@@ -1,0 +1,751 @@
+﻿pedido_id;data;produto;categoria;cliente_id;cidade;canal;quantidade;preco_unitario;status;receita;ano_mes
+PED-20250001;2025-01-01;Notebook Dell Inspiron 15;Informática;CLI-1126;Cuiabá - MT;Shopee;1;3584,44;Concluído;3584,44;2025-01
+PED-20250002;2025-01-01;Impressora Multifuncional HP;Informática;CLI-1016;Cuiabá - MT;Shopee;1;683,62;Concluído;683,62;2025-01
+PED-20250003;2025-01-02;Suporte Articulado para Monitor;Acessórios;CLI-1230;Salvador - BA;Mercado Livre;2;188,37;Concluído;376,74;2025-01
+PED-20250004;2025-01-02;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1111;Curitiba - PR;Mercado Livre;4;215,02;Concluído;860,08;2025-01
+PED-20250005;2025-01-02;Smartwatch Amazfit Bip;Eletrônicos;CLI-1023;Florianópolis - SC;Loja Física;2;504,18;Concluído;1008,36;2025-01
+PED-20250006;2025-01-05;Impressora Multifuncional HP;Informática;CLI-1322;Belo Horizonte - MG;Shopee;2;674,75;Concluído;1349,5;2025-01
+PED-20250007;2025-01-05;Monitor LG UltraWide 29;Informática;CLI-1041;Vitória - ES;Mercado Livre;3;1334,47;Concluído;4003,41;2025-01
+PED-20250008;2025-01-05;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1108;Belo Horizonte - MG;Shopee;2;276,27;Concluído;552,54;2025-01
+PED-20250009;2025-01-08;Boneca Barbie Profissões;Brinquedos;CLI-1126;Cuiabá - MT;Loja Física;1;90,21;Concluído;90,21;2025-01
+PED-20250010;2025-01-09;Hub USB-C 7 em 1;Acessórios;CLI-1029;Brasília - DF;Mercado Livre;1;165,38;Concluído;165,38;2025-01
+PED-20250011;2025-01-09;Monitor LG UltraWide 29;Informática;CLI-1291;Florianópolis - SC;Shopee;3;1352,67;Concluído;4058,01;2025-01
+PED-20250012;2025-01-10;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1127;Campinas - SP;Shopee;2;448,21;Concluído;896,42;2025-01
+PED-20250013;2025-01-12;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1071;Curitiba - PR;Mercado Livre;1;118,25;Concluído;118,25;2025-01
+PED-20250014;2025-01-12;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1217;Vitória - ES;Shopee;2;46,31;Concluído;92,62;2025-01
+PED-20250015;2025-01-14;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1006;Brasília - DF;Loja Física;2;156,96;Concluído;313,92;2025-01
+PED-20250016;2025-01-15;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1081;Brasília - DF;Loja Física;1;2349,46;Cancelado;2349,46;2025-01
+PED-20250017;2025-01-15;Boneca Barbie Profissões;Brinquedos;CLI-1055;Maceió - AL;Shopee;3;89,97;Concluído;269,91;2025-01
+PED-20250018;2025-01-16;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1083;São Paulo - SP;Shopee;1;44,43;Concluído;44,43;2025-01
+PED-20250019;2025-01-17;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1058;Goiânia - GO;Loja Física;4;149,73;Concluído;598,92;2025-01
+PED-20250020;2025-01-18;Mouse Sem Fio Logitech;Acessórios;CLI-1291;Belo Horizonte - MG;Shopee;4;116,79;Concluído;467,16;2025-01
+PED-20250021;2025-01-19;Boneca Barbie Profissões;Brinquedos;CLI-1244;Maceió - AL;Shopee;4;86,56;Concluído;346,24;2025-01
+PED-20250022;2025-01-20;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1103;Belém - PA;Shopee;2;478,69;Concluído;957,38;2025-01
+PED-20250023;2025-01-21;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1127;Fortaleza - CE;Shopee;1;288,49;Concluído;288,49;2025-01
+PED-20250024;2025-01-21;Boneca Barbie Profissões;Brinquedos;CLI-1324;Manaus - AM;Mercado Livre;1;85,47;Concluído;85,47;2025-01
+PED-20250025;2025-01-22;Impressora Multifuncional HP;Informática;CLI-1343;João Pessoa - PB;Shopee;1;670,95;Concluído;670,95;2025-01
+PED-20250026;2025-01-22;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1243;Campinas - SP;Mercado Livre;3;116,82;Concluído;350,46;2025-01
+PED-20250027;2025-01-23;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1028;Florianópolis - SC;Mercado Livre;2;375,63;Cancelado;751,26;2025-01
+PED-20250028;2025-01-23;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1098;Vitória - ES;Mercado Livre;1;2338,7;Concluído;2338,7;2025-01
+PED-20250029;2025-01-25;Mouse Sem Fio Logitech;Acessórios;CLI-1282;São Paulo - SP;Shopee;1;119,22;Concluído;119,22;2025-01
+PED-20250030;2025-01-27;Monitor LG UltraWide 29;Informática;CLI-1249;Salvador - BA;Loja Física;1;1255,65;Concluído;1255,65;2025-01
+PED-20250031;2025-01-28;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1136;Cuiabá - MT;Mercado Livre;4;366,88;Concluído;1467,52;2025-01
+PED-20250032;2025-01-28;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1112;Manaus - AM;Shopee;5;444,77;Concluído;2223,85;2025-01
+PED-20250033;2025-01-29;Notebook Dell Inspiron 15;Informática;CLI-1258;Campo Grande - MS;Mercado Livre;4;3529,36;Concluído;14117,44;2025-01
+PED-20250034;2025-02-02;Monitor LG UltraWide 29;Informática;CLI-1035;João Pessoa - PB;Mercado Livre;2;1242,95;Concluído;2485,9;2025-02
+PED-20250035;2025-02-02;Suporte Articulado para Monitor;Acessórios;CLI-1318;Manaus - AM;Shopee;1;191,69;Concluído;191,69;2025-02
+PED-20250036;2025-02-03;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1161;Goiânia - GO;Shopee;1;284,65;Concluído;284,65;2025-02
+PED-20250037;2025-02-04;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1038;Curitiba - PR;Shopee;1;229,33;Concluído;229,33;2025-02
+PED-20250038;2025-02-04;Impressora Multifuncional HP;Informática;CLI-1136;Fortaleza - CE;Mercado Livre;1;669,24;Concluído;669,24;2025-02
+PED-20250039;2025-02-05;Smartwatch Amazfit Bip;Eletrônicos;CLI-1279;Campo Grande - MS;Loja Física;2;481,92;Concluído;963,84;2025-02
+PED-20250040;2025-02-05;Impressora Multifuncional HP;Informática;CLI-1340;Curitiba - PR;Mercado Livre;1;675,18;Concluído;675,18;2025-02
+PED-20250041;2025-02-06;Boneca Barbie Profissões;Brinquedos;CLI-1310;Brasília - DF;Shopee;1;87,85;Concluído;87,85;2025-02
+PED-20250042;2025-02-06;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1027;São Paulo - SP;Mercado Livre;1;116,92;Concluído;116,92;2025-02
+PED-20250043;2025-02-06;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1135;Cuiabá - MT;Shopee;1;283,74;Concluído;283,74;2025-02
+PED-20250044;2025-02-07;Notebook Dell Inspiron 15;Informática;CLI-1077;Porto Alegre - RS;Shopee;1;3351,24;Concluído;3351,24;2025-02
+PED-20250045;2025-02-08;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1187;Belém - PA;Loja Física;3;437,97;Concluído;1313,91;2025-02
+PED-20250046;2025-02-08;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1182;Maceió - AL;Mercado Livre;2;45,75;Cancelado;91,5;2025-02
+PED-20250047;2025-02-08;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1091;Manaus - AM;Shopee;3;46,64;Concluído;139,92;2025-02
+PED-20250048;2025-02-10;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1056;Recife - PE;Shopee;1;448,3;Concluído;448,3;2025-02
+PED-20250049;2025-02-10;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1117;Brasília - DF;Mercado Livre;1;215,62;Concluído;215,62;2025-02
+PED-20250050;2025-02-10;SSD Kingston NV2 1TB;Informática;CLI-1261;São Paulo - SP;Shopee;1;413,75;Cancelado;413,75;2025-02
+PED-20250051;2025-02-11;SSD Kingston NV2 1TB;Informática;CLI-1136;Manaus - AM;Mercado Livre;1;406,5;Concluído;406,5;2025-02
+PED-20250052;2025-02-12;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1060;Campinas - SP;Mercado Livre;1;303,94;Concluído;303,94;2025-02
+PED-20250053;2025-02-12;Impressora Multifuncional HP;Informática;CLI-1276;Recife - PE;Shopee;2;718,32;Cancelado;1436,64;2025-02
+PED-20250054;2025-02-15;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1341;Curitiba - PR;Shopee;4;362,7;Concluído;1450,8;2025-02
+PED-20250055;2025-02-16;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1210;Recife - PE;Shopee;1;127,42;Concluído;127,42;2025-02
+PED-20250056;2025-02-16;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1090;São Paulo - SP;Shopee;2;183,09;Concluído;366,18;2025-02
+PED-20250057;2025-02-16;Smartwatch Amazfit Bip;Eletrônicos;CLI-1297;Recife - PE;Mercado Livre;2;484,54;Concluído;969,08;2025-02
+PED-20250058;2025-02-17;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1087;Maceió - AL;Shopee;2;123,42;Concluído;246,84;2025-02
+PED-20250059;2025-02-18;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1121;São Paulo - SP;Mercado Livre;2;2475,39;Concluído;4950,78;2025-02
+PED-20250060;2025-02-20;Monitor LG UltraWide 29;Informática;CLI-1313;João Pessoa - PB;Mercado Livre;3;1361,86;Concluído;4085,58;2025-02
+PED-20250061;2025-02-20;Mochila para Notebook 15.6;Acessórios;CLI-1125;Curitiba - PR;Loja Física;1;138,92;Concluído;138,92;2025-02
+PED-20250062;2025-02-22;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1266;Curitiba - PR;Loja Física;1;444,12;Concluído;444,12;2025-02
+PED-20250063;2025-02-22;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1342;Vitória - ES;Mercado Livre;1;472,84;Concluído;472,84;2025-02
+PED-20250064;2025-02-22;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1281;Vitória - ES;Loja Física;1;59,46;Concluído;59,46;2025-02
+PED-20250065;2025-02-22;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1142;Brasília - DF;Shopee;2;289,41;Concluído;578,82;2025-02
+PED-20250066;2025-02-23;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1121;Porto Alegre - RS;Shopee;1;357,37;Concluído;357,37;2025-02
+PED-20250067;2025-02-23;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1079;Cuiabá - MT;Mercado Livre;2;44,47;Concluído;88,94;2025-02
+PED-20250068;2025-02-23;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1216;São Paulo - SP;Loja Física;1;172,03;Concluído;172,03;2025-02
+PED-20250069;2025-02-27;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1181;Campinas - SP;Loja Física;1;119,62;Concluído;119,62;2025-02
+PED-20250070;2025-02-27;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1113;Florianópolis - SC;Shopee;1;61,7;Concluído;61,7;2025-02
+PED-20250071;2025-02-27;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1240;Florianópolis - SC;Shopee;4;387,5;Cancelado;1550,0;2025-02
+PED-20250072;2025-02-27;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1043;Rio de Janeiro - RJ;Shopee;2;60,88;Concluído;121,76;2025-02
+PED-20250073;2025-02-28;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1233;Campinas - SP;Mercado Livre;1;372,46;Concluído;372,46;2025-02
+PED-20250074;2025-03-03;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1277;Belo Horizonte - MG;Mercado Livre;1;2391,88;Cancelado;2391,88;2025-03
+PED-20250075;2025-03-04;Notebook Dell Inspiron 15;Informática;CLI-1103;Natal - RN;Mercado Livre;3;3657,26;Concluído;10971,78;2025-03
+PED-20250076;2025-03-04;Impressora Multifuncional HP;Informática;CLI-1239;Maceió - AL;Mercado Livre;2;719,85;Concluído;1439,7;2025-03
+PED-20250077;2025-03-06;Monitor LG UltraWide 29;Informática;CLI-1056;Florianópolis - SC;Shopee;2;1359,37;Cancelado;2718,74;2025-03
+PED-20250078;2025-03-06;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1322;Maceió - AL;Mercado Livre;1;439,54;Concluído;439,54;2025-03
+PED-20250079;2025-03-10;Impressora Multifuncional HP;Informática;CLI-1178;Manaus - AM;Mercado Livre;1;708,47;Concluído;708,47;2025-03
+PED-20250080;2025-03-10;Teclado Mecânico Redragon;Informática;CLI-1055;Vitória - ES;Loja Física;1;257,96;Concluído;257,96;2025-03
+PED-20250081;2025-03-10;Mochila para Notebook 15.6;Acessórios;CLI-1268;Cuiabá - MT;Loja Física;5;134,5;Concluído;672,5;2025-03
+PED-20250082;2025-03-11;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1304;Belo Horizonte - MG;Loja Física;1;178,74;Concluído;178,74;2025-03
+PED-20250083;2025-03-13;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1238;Natal - RN;Mercado Livre;2;369,29;Concluído;738,58;2025-03
+PED-20250084;2025-03-13;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1182;Brasília - DF;Loja Física;2;279,55;Concluído;559,1;2025-03
+PED-20250085;2025-03-15;LEGO Classic Caixa Criativa;Brinquedos;CLI-1098;Fortaleza - CE;Shopee;1;200,23;Concluído;200,23;2025-03
+PED-20250086;2025-03-16;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1009;Goiânia - GO;Shopee;1;178,97;Concluído;178,97;2025-03
+PED-20250087;2025-03-16;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1272;Belém - PA;Shopee;1;149,5;Cancelado;149,5;2025-03
+PED-20250088;2025-03-17;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1119;Cuiabá - MT;Mercado Livre;1;215,65;Concluído;215,65;2025-03
+PED-20250089;2025-03-17;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1248;Maceió - AL;Shopee;1;43,72;Concluído;43,72;2025-03
+PED-20250090;2025-03-19;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1152;Cuiabá - MT;Mercado Livre;1;2478,8;Concluído;2478,8;2025-03
+PED-20250091;2025-03-21;Hub USB-C 7 em 1;Acessórios;CLI-1028;Natal - RN;Mercado Livre;2;152,63;Concluído;305,26;2025-03
+PED-20250092;2025-03-22;Notebook Dell Inspiron 15;Informática;CLI-1241;Brasília - DF;Loja Física;1;3525,82;Concluído;3525,82;2025-03
+PED-20250093;2025-03-22;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1206;Porto Alegre - RS;Shopee;1;361,17;Concluído;361,17;2025-03
+PED-20250094;2025-03-22;Suporte Articulado para Monitor;Acessórios;CLI-1044;Maceió - AL;Shopee;5;198,43;Concluído;992,15;2025-03
+PED-20250095;2025-03-24;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1268;João Pessoa - PB;Mercado Livre;1;58,26;Cancelado;58,26;2025-03
+PED-20250096;2025-03-26;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1031;Recife - PE;Loja Física;2;221,41;Concluído;442,82;2025-03
+PED-20250097;2025-03-27;Hub USB-C 7 em 1;Acessórios;CLI-1081;Campinas - SP;Mercado Livre;1;162,47;Concluído;162,47;2025-03
+PED-20250098;2025-03-27;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1017;Vitória - ES;Shopee;1;289,03;Concluído;289,03;2025-03
+PED-20250099;2025-03-29;Monitor LG UltraWide 29;Informática;CLI-1321;Curitiba - PR;Mercado Livre;2;1354,07;Concluído;2708,14;2025-03
+PED-20250100;2025-03-31;Boneca Barbie Profissões;Brinquedos;CLI-1137;Goiânia - GO;Mercado Livre;3;91,23;Concluído;273,69;2025-03
+PED-20250101;2025-03-31;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1225;Brasília - DF;Shopee;1;62,42;Concluído;62,42;2025-03
+PED-20250102;2025-04-01;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1042;Maceió - AL;Shopee;2;59,86;Cancelado;119,72;2025-04
+PED-20250103;2025-04-02;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1346;Brasília - DF;Loja Física;3;2300,96;Concluído;6902,88;2025-04
+PED-20250104;2025-04-02;LEGO Classic Caixa Criativa;Brinquedos;CLI-1090;Salvador - BA;Loja Física;1;205,16;Concluído;205,16;2025-04
+PED-20250105;2025-04-04;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1252;Manaus - AM;Mercado Livre;5;121,52;Concluído;607,6;2025-04
+PED-20250106;2025-04-05;Monitor LG UltraWide 29;Informática;CLI-1254;Cuiabá - MT;Loja Física;1;1276,89;Cancelado;1276,89;2025-04
+PED-20250107;2025-04-05;Teclado Mecânico Redragon;Informática;CLI-1130;Campo Grande - MS;Mercado Livre;1;239,61;Cancelado;239,61;2025-04
+PED-20250108;2025-04-06;Impressora Multifuncional HP;Informática;CLI-1028;Vitória - ES;Shopee;1;686,38;Concluído;686,38;2025-04
+PED-20250109;2025-04-06;Monitor LG UltraWide 29;Informática;CLI-1068;Curitiba - PR;Shopee;4;1268,74;Concluído;5074,96;2025-04
+PED-20250110;2025-04-06;Impressora Multifuncional HP;Informática;CLI-1082;Fortaleza - CE;Mercado Livre;1;709,62;Concluído;709,62;2025-04
+PED-20250111;2025-04-08;Teclado Mecânico Redragon;Informática;CLI-1332;Campo Grande - MS;Shopee;3;261,07;Concluído;783,21;2025-04
+PED-20250112;2025-04-09;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1242;Maceió - AL;Mercado Livre;1;391,69;Concluído;391,69;2025-04
+PED-20250113;2025-04-09;Boneca Barbie Profissões;Brinquedos;CLI-1142;Campo Grande - MS;Mercado Livre;2;93,17;Concluído;186,34;2025-04
+PED-20250114;2025-04-09;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1153;Porto Alegre - RS;Shopee;3;2346,9;Concluído;7040,7;2025-04
+PED-20250115;2025-04-09;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1171;Manaus - AM;Shopee;2;289,45;Concluído;578,9;2025-04
+PED-20250116;2025-04-09;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1120;Natal - RN;Mercado Livre;3;45,32;Concluído;135,96;2025-04
+PED-20250117;2025-04-09;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1334;Campo Grande - MS;Mercado Livre;5;188,69;Concluído;943,45;2025-04
+PED-20250118;2025-04-09;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1226;Porto Alegre - RS;Mercado Livre;1;155,44;Cancelado;155,44;2025-04
+PED-20250119;2025-04-09;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1136;Manaus - AM;Shopee;1;439,48;Concluído;439,48;2025-04
+PED-20250120;2025-04-10;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1321;Rio de Janeiro - RJ;Loja Física;2;125,35;Concluído;250,7;2025-04
+PED-20250121;2025-04-10;LEGO Classic Caixa Criativa;Brinquedos;CLI-1148;Curitiba - PR;Mercado Livre;5;194,6;Concluído;973,0;2025-04
+PED-20250122;2025-04-13;Teclado Mecânico Redragon;Informática;CLI-1154;Goiânia - GO;Shopee;4;241,56;Concluído;966,24;2025-04
+PED-20250123;2025-04-13;Smartwatch Amazfit Bip;Eletrônicos;CLI-1126;Salvador - BA;Shopee;1;495,54;Concluído;495,54;2025-04
+PED-20250124;2025-04-13;Mouse Sem Fio Logitech;Acessórios;CLI-1196;Porto Alegre - RS;Loja Física;2;121,21;Concluído;242,42;2025-04
+PED-20250125;2025-04-14;Mochila para Notebook 15.6;Acessórios;CLI-1236;Goiânia - GO;Loja Física;1;140,92;Concluído;140,92;2025-04
+PED-20250126;2025-04-14;Boneca Barbie Profissões;Brinquedos;CLI-1177;Brasília - DF;Loja Física;5;86,07;Concluído;430,35;2025-04
+PED-20250127;2025-04-15;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1197;Belém - PA;Mercado Livre;3;213,29;Concluído;639,87;2025-04
+PED-20250128;2025-04-16;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1152;São Paulo - SP;Mercado Livre;1;157,29;Concluído;157,29;2025-04
+PED-20250129;2025-04-16;LEGO Classic Caixa Criativa;Brinquedos;CLI-1255;Fortaleza - CE;Shopee;3;208,11;Cancelado;624,33;2025-04
+PED-20250130;2025-04-16;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1098;Porto Alegre - RS;Shopee;2;145,69;Concluído;291,38;2025-04
+PED-20250131;2025-04-17;Notebook Dell Inspiron 15;Informática;CLI-1226;Goiânia - GO;Mercado Livre;1;3433,03;Concluído;3433,03;2025-04
+PED-20250132;2025-04-19;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1068;Campo Grande - MS;Mercado Livre;2;366,71;Concluído;733,42;2025-04
+PED-20250133;2025-04-21;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1247;Curitiba - PR;Loja Física;5;273,1;Concluído;1365,5;2025-04
+PED-20250134;2025-04-22;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1116;Cuiabá - MT;Loja Física;3;337,33;Concluído;1011,99;2025-04
+PED-20250135;2025-04-23;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1008;Brasília - DF;Mercado Livre;1;2468,73;Concluído;2468,73;2025-04
+PED-20250136;2025-04-23;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1191;Cuiabá - MT;Mercado Livre;1;123,77;Concluído;123,77;2025-04
+PED-20250137;2025-04-23;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1033;Campinas - SP;Shopee;2;126,28;Concluído;252,56;2025-04
+PED-20250138;2025-04-25;Monitor LG UltraWide 29;Informática;CLI-1020;Cuiabá - MT;Mercado Livre;1;1239,94;Concluído;1239,94;2025-04
+PED-20250139;2025-04-26;Mochila para Notebook 15.6;Acessórios;CLI-1344;João Pessoa - PB;Shopee;4;138,36;Concluído;553,44;2025-04
+PED-20250140;2025-04-27;Mochila para Notebook 15.6;Acessórios;CLI-1251;Belém - PA;Mercado Livre;2;141,15;Cancelado;282,3;2025-04
+PED-20250141;2025-04-27;Mochila para Notebook 15.6;Acessórios;CLI-1121;Cuiabá - MT;Shopee;3;138,23;Concluído;414,69;2025-04
+PED-20250142;2025-04-28;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1098;Belo Horizonte - MG;Loja Física;5;2374,56;Cancelado;11872,8;2025-04
+PED-20250143;2025-04-28;Suporte Articulado para Monitor;Acessórios;CLI-1026;João Pessoa - PB;Mercado Livre;2;198,85;Concluído;397,7;2025-04
+PED-20250144;2025-04-29;Mouse Sem Fio Logitech;Acessórios;CLI-1284;Manaus - AM;Loja Física;1;123,85;Concluído;123,85;2025-04
+PED-20250145;2025-04-30;Suporte Articulado para Monitor;Acessórios;CLI-1075;Curitiba - PR;Shopee;5;180,46;Concluído;902,3;2025-04
+PED-20250146;2025-04-30;Monitor LG UltraWide 29;Informática;CLI-1122;Porto Alegre - RS;Mercado Livre;2;1235,98;Concluído;2471,96;2025-04
+PED-20250147;2025-05-02;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1033;Curitiba - PR;Shopee;1;278,7;Concluído;278,7;2025-05
+PED-20250148;2025-05-02;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1315;Campo Grande - MS;Loja Física;1;281,83;Concluído;281,83;2025-05
+PED-20250149;2025-05-03;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1016;Curitiba - PR;Mercado Livre;1;384,43;Concluído;384,43;2025-05
+PED-20250150;2025-05-04;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1042;Maceió - AL;Mercado Livre;1;172,23;Concluído;172,23;2025-05
+PED-20250151;2025-05-05;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1196;Maceió - AL;Shopee;5;61,17;Concluído;305,85;2025-05
+PED-20250152;2025-05-06;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1059;Recife - PE;Shopee;3;360,16;Concluído;1080,48;2025-05
+PED-20250153;2025-05-06;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1212;Curitiba - PR;Mercado Livre;1;186,88;Concluído;186,88;2025-05
+PED-20250154;2025-05-07;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1131;Belo Horizonte - MG;Loja Física;1;371,89;Concluído;371,89;2025-05
+PED-20250155;2025-05-08;Notebook Dell Inspiron 15;Informática;CLI-1050;Rio de Janeiro - RJ;Mercado Livre;2;3357,53;Concluído;6715,06;2025-05
+PED-20250156;2025-05-09;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1344;Campinas - SP;Shopee;1;60,27;Concluído;60,27;2025-05
+PED-20250157;2025-05-10;SSD Kingston NV2 1TB;Informática;CLI-1181;Natal - RN;Mercado Livre;1;424,22;Concluído;424,22;2025-05
+PED-20250158;2025-05-11;Mouse Sem Fio Logitech;Acessórios;CLI-1285;Campinas - SP;Shopee;1;118,1;Concluído;118,1;2025-05
+PED-20250159;2025-05-11;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1330;Brasília - DF;Shopee;2;60,58;Concluído;121,16;2025-05
+PED-20250160;2025-05-11;Monitor LG UltraWide 29;Informática;CLI-1159;Porto Alegre - RS;Mercado Livre;4;1269,55;Concluído;5078,2;2025-05
+PED-20250161;2025-05-12;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1325;Florianópolis - SC;Shopee;5;114,74;Concluído;573,7;2025-05
+PED-20250162;2025-05-13;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1190;Maceió - AL;Loja Física;1;177,04;Concluído;177,04;2025-05
+PED-20250163;2025-05-13;Notebook Dell Inspiron 15;Informática;CLI-1317;Campinas - SP;Mercado Livre;1;3379,36;Concluído;3379,36;2025-05
+PED-20250164;2025-05-14;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1140;Curitiba - PR;Mercado Livre;1;288,22;Concluído;288,22;2025-05
+PED-20250165;2025-05-15;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1342;Rio de Janeiro - RJ;Loja Física;1;129,73;Concluído;129,73;2025-05
+PED-20250166;2025-05-15;Monitor LG UltraWide 29;Informática;CLI-1109;Curitiba - PR;Mercado Livre;2;1273,2;Concluído;2546,4;2025-05
+PED-20250167;2025-05-18;Teclado Mecânico Redragon;Informática;CLI-1090;Cuiabá - MT;Mercado Livre;1;256,07;Concluído;256,07;2025-05
+PED-20250168;2025-05-19;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1022;Manaus - AM;Mercado Livre;1;2374,31;Concluído;2374,31;2025-05
+PED-20250169;2025-05-23;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1328;Manaus - AM;Mercado Livre;1;120,78;Concluído;120,78;2025-05
+PED-20250170;2025-05-23;Suporte Articulado para Monitor;Acessórios;CLI-1186;João Pessoa - PB;Mercado Livre;1;189,14;Concluído;189,14;2025-05
+PED-20250171;2025-05-24;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1159;Belo Horizonte - MG;Shopee;2;277,68;Concluído;555,36;2025-05
+PED-20250172;2025-05-24;LEGO Classic Caixa Criativa;Brinquedos;CLI-1100;Porto Alegre - RS;Shopee;4;200,51;Concluído;802,04;2025-05
+PED-20250173;2025-05-24;Mouse Sem Fio Logitech;Acessórios;CLI-1102;Belo Horizonte - MG;Shopee;1;115,66;Concluído;115,66;2025-05
+PED-20250174;2025-05-24;Mochila para Notebook 15.6;Acessórios;CLI-1289;João Pessoa - PB;Loja Física;2;138,5;Concluído;277,0;2025-05
+PED-20250175;2025-05-25;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1322;Goiânia - GO;Shopee;1;155,36;Concluído;155,36;2025-05
+PED-20250176;2025-05-25;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1260;Belém - PA;Mercado Livre;1;124,13;Concluído;124,13;2025-05
+PED-20250177;2025-05-26;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1047;Cuiabá - MT;Shopee;2;2433,71;Concluído;4867,42;2025-05
+PED-20250178;2025-05-27;Teclado Mecânico Redragon;Informática;CLI-1293;Porto Alegre - RS;Shopee;2;260,12;Concluído;520,24;2025-05
+PED-20250179;2025-05-28;Teclado Mecânico Redragon;Informática;CLI-1176;Rio de Janeiro - RJ;Shopee;5;239,99;Concluído;1199,95;2025-05
+PED-20250180;2025-05-29;Mochila para Notebook 15.6;Acessórios;CLI-1269;Goiânia - GO;Mercado Livre;1;145,82;Concluído;145,82;2025-05
+PED-20250181;2025-05-30;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1348;Belo Horizonte - MG;Shopee;2;184,84;Concluído;369,68;2025-05
+PED-20250182;2025-05-31;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1198;Maceió - AL;Shopee;1;2412,91;Concluído;2412,91;2025-05
+PED-20250183;2025-05-31;Hub USB-C 7 em 1;Acessórios;CLI-1340;Florianópolis - SC;Loja Física;1;153,21;Concluído;153,21;2025-05
+PED-20250184;2025-06-01;Suporte Articulado para Monitor;Acessórios;CLI-1044;Porto Alegre - RS;Shopee;1;193,87;Concluído;193,87;2025-06
+PED-20250185;2025-06-02;LEGO Classic Caixa Criativa;Brinquedos;CLI-1217;Recife - PE;Mercado Livre;1;202,82;Concluído;202,82;2025-06
+PED-20250186;2025-06-03;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1071;Campo Grande - MS;Shopee;1;367,33;Concluído;367,33;2025-06
+PED-20250187;2025-06-03;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1173;Porto Alegre - RS;Shopee;3;57,13;Concluído;171,39;2025-06
+PED-20250188;2025-06-04;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1320;Campinas - SP;Mercado Livre;3;46,49;Concluído;139,47;2025-06
+PED-20250189;2025-06-06;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1313;Cuiabá - MT;Mercado Livre;1;293,04;Concluído;293,04;2025-06
+PED-20250190;2025-06-07;Hub USB-C 7 em 1;Acessórios;CLI-1241;João Pessoa - PB;Shopee;4;167,34;Concluído;669,36;2025-06
+PED-20250191;2025-06-09;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1196;Recife - PE;Mercado Livre;1;184,75;Concluído;184,75;2025-06
+PED-20250192;2025-06-09;Boneca Barbie Profissões;Brinquedos;CLI-1027;Curitiba - PR;Shopee;2;93,25;Concluído;186,5;2025-06
+PED-20250193;2025-06-09;LEGO Classic Caixa Criativa;Brinquedos;CLI-1083;Campinas - SP;Mercado Livre;1;195,6;Cancelado;195,6;2025-06
+PED-20250194;2025-06-10;Monitor LG UltraWide 29;Informática;CLI-1179;Belém - PA;Mercado Livre;4;1340,14;Concluído;5360,56;2025-06
+PED-20250195;2025-06-10;Mochila para Notebook 15.6;Acessórios;CLI-1192;Manaus - AM;Mercado Livre;1;145,87;Concluído;145,87;2025-06
+PED-20250196;2025-06-10;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1242;Vitória - ES;Shopee;2;42,92;Concluído;85,84;2025-06
+PED-20250197;2025-06-11;LEGO Classic Caixa Criativa;Brinquedos;CLI-1010;Maceió - AL;Shopee;1;208,01;Concluído;208,01;2025-06
+PED-20250198;2025-06-12;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1148;Maceió - AL;Mercado Livre;1;115,24;Concluído;115,24;2025-06
+PED-20250199;2025-06-12;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1256;Fortaleza - CE;Shopee;2;336,28;Concluído;672,56;2025-06
+PED-20250200;2025-06-14;Hub USB-C 7 em 1;Acessórios;CLI-1315;Belo Horizonte - MG;Mercado Livre;1;158,77;Concluído;158,77;2025-06
+PED-20250201;2025-06-15;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1270;São Paulo - SP;Shopee;1;143,42;Concluído;143,42;2025-06
+PED-20250202;2025-06-16;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1199;Belo Horizonte - MG;Mercado Livre;5;171,69;Concluído;858,45;2025-06
+PED-20250203;2025-06-16;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1322;Porto Alegre - RS;Shopee;1;286,42;Concluído;286,42;2025-06
+PED-20250204;2025-06-17;SSD Kingston NV2 1TB;Informática;CLI-1330;Natal - RN;Shopee;1;421,93;Concluído;421,93;2025-06
+PED-20250205;2025-06-17;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1235;Rio de Janeiro - RJ;Shopee;1;43,03;Concluído;43,03;2025-06
+PED-20250206;2025-06-19;Smartwatch Amazfit Bip;Eletrônicos;CLI-1279;Goiânia - GO;Shopee;1;499,77;Concluído;499,77;2025-06
+PED-20250207;2025-06-20;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1170;Florianópolis - SC;Mercado Livre;1;2486,76;Concluído;2486,76;2025-06
+PED-20250208;2025-06-21;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1096;Campo Grande - MS;Loja Física;1;177,0;Concluído;177,0;2025-06
+PED-20250209;2025-06-22;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1041;Goiânia - GO;Mercado Livre;1;2453,48;Cancelado;2453,48;2025-06
+PED-20250210;2025-06-22;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1339;Salvador - BA;Shopee;1;2298,26;Concluído;2298,26;2025-06
+PED-20250211;2025-06-23;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1181;Rio de Janeiro - RJ;Shopee;2;218,74;Concluído;437,48;2025-06
+PED-20250212;2025-06-25;Teclado Mecânico Redragon;Informática;CLI-1348;Vitória - ES;Loja Física;1;246,48;Concluído;246,48;2025-06
+PED-20250213;2025-06-26;Monitor LG UltraWide 29;Informática;CLI-1331;Maceió - AL;Shopee;1;1242,78;Concluído;1242,78;2025-06
+PED-20250214;2025-06-26;Mochila para Notebook 15.6;Acessórios;CLI-1191;Belém - PA;Mercado Livre;1;145,24;Concluído;145,24;2025-06
+PED-20250215;2025-06-27;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1128;Campo Grande - MS;Mercado Livre;5;223,19;Concluído;1115,95;2025-06
+PED-20250216;2025-06-29;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1134;Natal - RN;Shopee;2;278,82;Concluído;557,64;2025-06
+PED-20250217;2025-06-30;Mouse Sem Fio Logitech;Acessórios;CLI-1038;Belo Horizonte - MG;Mercado Livre;1;115,53;Cancelado;115,53;2025-06
+PED-20250218;2025-07-01;Smartwatch Amazfit Bip;Eletrônicos;CLI-1282;Salvador - BA;Loja Física;1;509,46;Cancelado;509,46;2025-07
+PED-20250219;2025-07-02;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1103;Belém - PA;Shopee;2;126,32;Concluído;252,64;2025-07
+PED-20250220;2025-07-03;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1283;Florianópolis - SC;Mercado Livre;1;59,11;Cancelado;59,11;2025-07
+PED-20250221;2025-07-03;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1210;Belo Horizonte - MG;Loja Física;3;287,31;Concluído;861,93;2025-07
+PED-20250222;2025-07-05;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1177;João Pessoa - PB;Shopee;1;183,14;Concluído;183,14;2025-07
+PED-20250223;2025-07-06;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1029;Salvador - BA;Mercado Livre;3;44,7;Concluído;134,1;2025-07
+PED-20250224;2025-07-07;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1266;Cuiabá - MT;Mercado Livre;3;275,59;Concluído;826,77;2025-07
+PED-20250225;2025-07-08;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1315;João Pessoa - PB;Mercado Livre;1;283,4;Concluído;283,4;2025-07
+PED-20250226;2025-07-09;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1310;São Paulo - SP;Mercado Livre;1;45,71;Cancelado;45,71;2025-07
+PED-20250227;2025-07-09;Notebook Dell Inspiron 15;Informática;CLI-1296;Maceió - AL;Shopee;1;3656,89;Concluído;3656,89;2025-07
+PED-20250228;2025-07-09;Teclado Mecânico Redragon;Informática;CLI-1280;Florianópolis - SC;Shopee;1;259,62;Cancelado;259,62;2025-07
+PED-20250229;2025-07-09;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1031;Manaus - AM;Shopee;1;362,82;Concluído;362,82;2025-07
+PED-20250230;2025-07-09;Boneca Barbie Profissões;Brinquedos;CLI-1164;Porto Alegre - RS;Loja Física;2;88,22;Concluído;176,44;2025-07
+PED-20250231;2025-07-10;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1164;Porto Alegre - RS;Mercado Livre;1;130,7;Concluído;130,7;2025-07
+PED-20250232;2025-07-10;Notebook Dell Inspiron 15;Informática;CLI-1197;Salvador - BA;Loja Física;3;3426,48;Concluído;10279,44;2025-07
+PED-20250233;2025-07-11;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1098;Natal - RN;Shopee;2;132,77;Concluído;265,54;2025-07
+PED-20250234;2025-07-11;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1202;Belém - PA;Mercado Livre;1;360,93;Cancelado;360,93;2025-07
+PED-20250235;2025-07-11;Notebook Dell Inspiron 15;Informática;CLI-1306;Cuiabá - MT;Shopee;3;3423,38;Concluído;10270,14;2025-07
+PED-20250236;2025-07-13;Notebook Dell Inspiron 15;Informática;CLI-1136;Florianópolis - SC;Mercado Livre;2;3475,73;Concluído;6951,46;2025-07
+PED-20250237;2025-07-14;Impressora Multifuncional HP;Informática;CLI-1186;Cuiabá - MT;Shopee;2;693,26;Concluído;1386,52;2025-07
+PED-20250238;2025-07-14;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1061;Manaus - AM;Mercado Livre;1;132,24;Concluído;132,24;2025-07
+PED-20250239;2025-07-15;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1102;Rio de Janeiro - RJ;Mercado Livre;2;153,72;Concluído;307,44;2025-07
+PED-20250240;2025-07-15;Hub USB-C 7 em 1;Acessórios;CLI-1266;Manaus - AM;Shopee;1;164,76;Concluído;164,76;2025-07
+PED-20250241;2025-07-17;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1316;Campo Grande - MS;Mercado Livre;2;144,84;Concluído;289,68;2025-07
+PED-20250242;2025-07-20;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1154;Curitiba - PR;Mercado Livre;1;122,4;Concluído;122,4;2025-07
+PED-20250243;2025-07-20;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1323;João Pessoa - PB;Loja Física;1;284,32;Concluído;284,32;2025-07
+PED-20250244;2025-07-20;Boneca Barbie Profissões;Brinquedos;CLI-1299;Florianópolis - SC;Shopee;1;91,89;Concluído;91,89;2025-07
+PED-20250245;2025-07-21;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1057;Campinas - SP;Mercado Livre;1;42,89;Concluído;42,89;2025-07
+PED-20250246;2025-07-22;Mochila para Notebook 15.6;Acessórios;CLI-1314;Rio de Janeiro - RJ;Shopee;4;139,03;Concluído;556,12;2025-07
+PED-20250247;2025-07-22;Suporte Articulado para Monitor;Acessórios;CLI-1167;Salvador - BA;Mercado Livre;5;184,34;Concluído;921,7;2025-07
+PED-20250248;2025-07-23;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1182;Brasília - DF;Shopee;2;285,33;Concluído;570,66;2025-07
+PED-20250249;2025-07-24;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1127;Goiânia - GO;Loja Física;1;116,21;Concluído;116,21;2025-07
+PED-20250250;2025-07-25;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1251;Brasília - DF;Loja Física;1;285,22;Concluído;285,22;2025-07
+PED-20250251;2025-07-26;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1279;Porto Alegre - RS;Loja Física;1;2416,63;Cancelado;2416,63;2025-07
+PED-20250252;2025-07-26;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1041;Natal - RN;Mercado Livre;1;2348,05;Concluído;2348,05;2025-07
+PED-20250253;2025-07-27;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1139;Maceió - AL;Mercado Livre;4;46,48;Concluído;185,92;2025-07
+PED-20250254;2025-08-01;Boneca Barbie Profissões;Brinquedos;CLI-1343;Curitiba - PR;Mercado Livre;4;87,58;Concluído;350,32;2025-08
+PED-20250255;2025-08-03;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1052;Salvador - BA;Loja Física;2;224,68;Concluído;449,36;2025-08
+PED-20250256;2025-08-03;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1103;Rio de Janeiro - RJ;Mercado Livre;2;179,49;Concluído;358,98;2025-08
+PED-20250257;2025-08-05;Impressora Multifuncional HP;Informática;CLI-1020;Salvador - BA;Loja Física;4;670,55;Concluído;2682,2;2025-08
+PED-20250258;2025-08-05;Teclado Mecânico Redragon;Informática;CLI-1096;Rio de Janeiro - RJ;Loja Física;4;257,1;Cancelado;1028,4;2025-08
+PED-20250259;2025-08-05;SSD Kingston NV2 1TB;Informática;CLI-1055;Cuiabá - MT;Shopee;4;422,85;Concluído;1691,4;2025-08
+PED-20250260;2025-08-05;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1069;Curitiba - PR;Mercado Livre;3;124,57;Concluído;373,71;2025-08
+PED-20250261;2025-08-06;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1332;Goiânia - GO;Shopee;1;286,37;Concluído;286,37;2025-08
+PED-20250262;2025-08-06;Boneca Barbie Profissões;Brinquedos;CLI-1328;Belo Horizonte - MG;Shopee;3;86,98;Concluído;260,94;2025-08
+PED-20250263;2025-08-08;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1072;Florianópolis - SC;Mercado Livre;1;338,87;Cancelado;338,87;2025-08
+PED-20250264;2025-08-08;Mochila para Notebook 15.6;Acessórios;CLI-1169;Belém - PA;Mercado Livre;1;142,53;Concluído;142,53;2025-08
+PED-20250265;2025-08-08;Mouse Sem Fio Logitech;Acessórios;CLI-1239;Goiânia - GO;Shopee;1;121,91;Concluído;121,91;2025-08
+PED-20250266;2025-08-08;SSD Kingston NV2 1TB;Informática;CLI-1114;Maceió - AL;Mercado Livre;1;414,44;Concluído;414,44;2025-08
+PED-20250267;2025-08-11;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1242;Fortaleza - CE;Loja Física;2;386,65;Concluído;773,3;2025-08
+PED-20250268;2025-08-11;LEGO Classic Caixa Criativa;Brinquedos;CLI-1271;Rio de Janeiro - RJ;Shopee;2;200,41;Concluído;400,82;2025-08
+PED-20250269;2025-08-12;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1275;Curitiba - PR;Shopee;1;58,12;Concluído;58,12;2025-08
+PED-20250270;2025-08-13;Suporte Articulado para Monitor;Acessórios;CLI-1262;Campinas - SP;Mercado Livre;1;189,69;Concluído;189,69;2025-08
+PED-20250271;2025-08-13;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1237;Brasília - DF;Mercado Livre;2;277,08;Concluído;554,16;2025-08
+PED-20250272;2025-08-13;Monitor LG UltraWide 29;Informática;CLI-1024;Rio de Janeiro - RJ;Shopee;1;1309,17;Concluído;1309,17;2025-08
+PED-20250273;2025-08-14;Teclado Mecânico Redragon;Informática;CLI-1210;Campinas - SP;Shopee;1;238,2;Concluído;238,2;2025-08
+PED-20250274;2025-08-15;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1194;Cuiabá - MT;Shopee;1;377,05;Concluído;377,05;2025-08
+PED-20250275;2025-08-15;Hub USB-C 7 em 1;Acessórios;CLI-1276;São Paulo - SP;Loja Física;1;153,8;Concluído;153,8;2025-08
+PED-20250276;2025-08-17;SSD Kingston NV2 1TB;Informática;CLI-1279;Vitória - ES;Mercado Livre;1;418,45;Concluído;418,45;2025-08
+PED-20250277;2025-08-17;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1058;São Paulo - SP;Shopee;1;273,62;Concluído;273,62;2025-08
+PED-20250278;2025-08-18;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1305;Rio de Janeiro - RJ;Shopee;1;43,05;Concluído;43,05;2025-08
+PED-20250279;2025-08-18;Mouse Sem Fio Logitech;Acessórios;CLI-1120;Porto Alegre - RS;Shopee;1;118,73;Concluído;118,73;2025-08
+PED-20250280;2025-08-19;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1295;Manaus - AM;Shopee;1;145,92;Concluído;145,92;2025-08
+PED-20250281;2025-08-19;Hub USB-C 7 em 1;Acessórios;CLI-1339;Cuiabá - MT;Mercado Livre;1;165,92;Concluído;165,92;2025-08
+PED-20250282;2025-08-19;Boneca Barbie Profissões;Brinquedos;CLI-1219;Florianópolis - SC;Mercado Livre;2;91,03;Concluído;182,06;2025-08
+PED-20250283;2025-08-21;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1210;Natal - RN;Shopee;1;152,84;Concluído;152,84;2025-08
+PED-20250284;2025-08-21;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1074;Campinas - SP;Shopee;3;44,1;Cancelado;132,3;2025-08
+PED-20250285;2025-08-21;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1125;Vitória - ES;Mercado Livre;1;57,71;Concluído;57,71;2025-08
+PED-20250286;2025-08-21;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1098;Rio de Janeiro - RJ;Shopee;1;2407,55;Concluído;2407,55;2025-08
+PED-20250287;2025-08-22;Monitor LG UltraWide 29;Informática;CLI-1301;Manaus - AM;Shopee;2;1338,57;Concluído;2677,14;2025-08
+PED-20250288;2025-08-23;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1098;Natal - RN;Loja Física;5;2329,86;Concluído;11649,3;2025-08
+PED-20250289;2025-08-24;Suporte Articulado para Monitor;Acessórios;CLI-1204;Florianópolis - SC;Shopee;4;193,77;Concluído;775,08;2025-08
+PED-20250290;2025-08-25;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1158;Curitiba - PR;Shopee;1;294,21;Concluído;294,21;2025-08
+PED-20250291;2025-08-27;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1190;Porto Alegre - RS;Loja Física;1;229,01;Concluído;229,01;2025-08
+PED-20250292;2025-08-29;SSD Kingston NV2 1TB;Informática;CLI-1300;Manaus - AM;Mercado Livre;2;422,24;Concluído;844,48;2025-08
+PED-20250293;2025-08-30;Mochila para Notebook 15.6;Acessórios;CLI-1126;Brasília - DF;Shopee;1;139,97;Concluído;139,97;2025-08
+PED-20250294;2025-08-30;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1181;Cuiabá - MT;Shopee;1;179,2;Concluído;179,2;2025-08
+PED-20250295;2025-08-31;Impressora Multifuncional HP;Informática;CLI-1039;Campinas - SP;Shopee;4;656,88;Concluído;2627,52;2025-08
+PED-20250296;2025-09-01;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1078;Maceió - AL;Mercado Livre;1;43,06;Concluído;43,06;2025-09
+PED-20250297;2025-09-03;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1009;Campo Grande - MS;Mercado Livre;1;121,81;Concluído;121,81;2025-09
+PED-20250298;2025-09-04;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1009;Salvador - BA;Mercado Livre;1;136,1;Concluído;136,1;2025-09
+PED-20250299;2025-09-04;Notebook Dell Inspiron 15;Informática;CLI-1124;Brasília - DF;Loja Física;1;3508,43;Concluído;3508,43;2025-09
+PED-20250300;2025-09-06;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1208;Goiânia - GO;Shopee;1;345,46;Concluído;345,46;2025-09
+PED-20250301;2025-09-07;Notebook Dell Inspiron 15;Informática;CLI-1195;Salvador - BA;Shopee;1;3357,63;Concluído;3357,63;2025-09
+PED-20250302;2025-09-08;Teclado Mecânico Redragon;Informática;CLI-1331;Curitiba - PR;Loja Física;2;258,53;Concluído;517,06;2025-09
+PED-20250303;2025-09-09;LEGO Classic Caixa Criativa;Brinquedos;CLI-1291;Brasília - DF;Mercado Livre;1;194,5;Concluído;194,5;2025-09
+PED-20250304;2025-09-09;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1092;João Pessoa - PB;Loja Física;4;60,85;Concluído;243,4;2025-09
+PED-20250305;2025-09-10;Mochila para Notebook 15.6;Acessórios;CLI-1154;Florianópolis - SC;Loja Física;1;144,96;Concluído;144,96;2025-09
+PED-20250306;2025-09-10;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1072;Belém - PA;Mercado Livre;2;148,16;Concluído;296,32;2025-09
+PED-20250307;2025-09-10;Notebook Dell Inspiron 15;Informática;CLI-1039;Florianópolis - SC;Loja Física;1;3477,88;Concluído;3477,88;2025-09
+PED-20250308;2025-09-10;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1231;Campinas - SP;Loja Física;1;2431,18;Concluído;2431,18;2025-09
+PED-20250309;2025-09-10;Suporte Articulado para Monitor;Acessórios;CLI-1044;Belo Horizonte - MG;Mercado Livre;2;192,95;Concluído;385,9;2025-09
+PED-20250310;2025-09-11;SSD Kingston NV2 1TB;Informática;CLI-1325;Belo Horizonte - MG;Mercado Livre;1;405,48;Concluído;405,48;2025-09
+PED-20250311;2025-09-11;SSD Kingston NV2 1TB;Informática;CLI-1139;Cuiabá - MT;Mercado Livre;1;417,68;Concluído;417,68;2025-09
+PED-20250312;2025-09-11;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1014;Manaus - AM;Shopee;1;59,35;Concluído;59,35;2025-09
+PED-20250313;2025-09-13;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1199;Fortaleza - CE;Shopee;2;342,62;Concluído;685,24;2025-09
+PED-20250314;2025-09-13;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1195;Porto Alegre - RS;Mercado Livre;1;57,92;Concluído;57,92;2025-09
+PED-20250315;2025-09-15;Monitor LG UltraWide 29;Informática;CLI-1216;Fortaleza - CE;Mercado Livre;1;1290,51;Concluído;1290,51;2025-09
+PED-20250316;2025-09-16;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1235;Manaus - AM;Loja Física;1;293,28;Concluído;293,28;2025-09
+PED-20250317;2025-09-16;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1169;Maceió - AL;Loja Física;1;123,55;Concluído;123,55;2025-09
+PED-20250318;2025-09-20;Hub USB-C 7 em 1;Acessórios;CLI-1103;Manaus - AM;Mercado Livre;1;157,03;Concluído;157,03;2025-09
+PED-20250319;2025-09-21;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1125;Belém - PA;Shopee;1;396,73;Concluído;396,73;2025-09
+PED-20250320;2025-09-22;Impressora Multifuncional HP;Informática;CLI-1280;Vitória - ES;Mercado Livre;1;668,32;Concluído;668,32;2025-09
+PED-20250321;2025-09-25;Mochila para Notebook 15.6;Acessórios;CLI-1036;Natal - RN;Mercado Livre;3;143,14;Concluído;429,42;2025-09
+PED-20250322;2025-09-25;Hub USB-C 7 em 1;Acessórios;CLI-1338;Vitória - ES;Mercado Livre;1;155,77;Concluído;155,77;2025-09
+PED-20250323;2025-09-25;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1274;Cuiabá - MT;Shopee;1;120,89;Cancelado;120,89;2025-09
+PED-20250324;2025-09-26;SSD Kingston NV2 1TB;Informática;CLI-1275;Fortaleza - CE;Mercado Livre;2;428,47;Cancelado;856,94;2025-09
+PED-20250325;2025-09-27;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1023;Manaus - AM;Shopee;2;284,01;Concluído;568,02;2025-09
+PED-20250326;2025-09-28;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1133;João Pessoa - PB;Shopee;1;332,77;Concluído;332,77;2025-09
+PED-20250327;2025-09-28;Mochila para Notebook 15.6;Acessórios;CLI-1238;Belém - PA;Shopee;2;137,25;Concluído;274,5;2025-09
+PED-20250328;2025-09-29;Teclado Mecânico Redragon;Informática;CLI-1213;Porto Alegre - RS;Loja Física;4;240,02;Concluído;960,08;2025-09
+PED-20250329;2025-09-30;Smartwatch Amazfit Bip;Eletrônicos;CLI-1106;Vitória - ES;Mercado Livre;1;491,17;Concluído;491,17;2025-09
+PED-20250330;2025-10-01;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1059;Salvador - BA;Mercado Livre;1;2351,08;Concluído;2351,08;2025-10
+PED-20250331;2025-10-04;Suporte Articulado para Monitor;Acessórios;CLI-1082;Florianópolis - SC;Shopee;1;183,72;Concluído;183,72;2025-10
+PED-20250332;2025-10-04;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1222;Vitória - ES;Loja Física;1;45,63;Concluído;45,63;2025-10
+PED-20250333;2025-10-04;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1110;Belo Horizonte - MG;Loja Física;1;118,57;Concluído;118,57;2025-10
+PED-20250334;2025-10-04;LEGO Classic Caixa Criativa;Brinquedos;CLI-1275;Brasília - DF;Shopee;1;205,89;Concluído;205,89;2025-10
+PED-20250335;2025-10-06;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1161;Belém - PA;Shopee;2;303,41;Concluído;606,82;2025-10
+PED-20250336;2025-10-07;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1345;Belo Horizonte - MG;Shopee;2;383,45;Concluído;766,9;2025-10
+PED-20250337;2025-10-07;Hub USB-C 7 em 1;Acessórios;CLI-1157;Florianópolis - SC;Mercado Livre;1;153,79;Concluído;153,79;2025-10
+PED-20250338;2025-10-08;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1197;Salvador - BA;Shopee;1;279,4;Concluído;279,4;2025-10
+PED-20250339;2025-10-09;Boneca Barbie Profissões;Brinquedos;CLI-1072;Belém - PA;Shopee;1;89,81;Concluído;89,81;2025-10
+PED-20250340;2025-10-10;Teclado Mecânico Redragon;Informática;CLI-1197;Natal - RN;Shopee;5;240,82;Concluído;1204,1;2025-10
+PED-20250341;2025-10-10;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1043;Rio de Janeiro - RJ;Mercado Livre;2;179,7;Concluído;359,4;2025-10
+PED-20250342;2025-10-11;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1087;Natal - RN;Shopee;2;280,95;Concluído;561,9;2025-10
+PED-20250343;2025-10-12;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1059;Cuiabá - MT;Loja Física;1;57,58;Concluído;57,58;2025-10
+PED-20250344;2025-10-12;Teclado Mecânico Redragon;Informática;CLI-1218;Goiânia - GO;Shopee;1;251,06;Concluído;251,06;2025-10
+PED-20250345;2025-10-15;Teclado Mecânico Redragon;Informática;CLI-1045;Fortaleza - CE;Shopee;1;243,97;Cancelado;243,97;2025-10
+PED-20250346;2025-10-16;Suporte Articulado para Monitor;Acessórios;CLI-1313;Recife - PE;Mercado Livre;2;193,49;Concluído;386,98;2025-10
+PED-20250347;2025-10-16;Mouse Sem Fio Logitech;Acessórios;CLI-1273;Goiânia - GO;Mercado Livre;1;120,74;Concluído;120,74;2025-10
+PED-20250348;2025-10-21;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1264;Campinas - SP;Mercado Livre;5;126,88;Concluído;634,4;2025-10
+PED-20250349;2025-10-23;SSD Kingston NV2 1TB;Informática;CLI-1065;Manaus - AM;Mercado Livre;2;435,42;Concluído;870,84;2025-10
+PED-20250350;2025-10-25;Mochila para Notebook 15.6;Acessórios;CLI-1296;Belo Horizonte - MG;Mercado Livre;2;138,85;Concluído;277,7;2025-10
+PED-20250351;2025-10-28;Teclado Mecânico Redragon;Informática;CLI-1143;Natal - RN;Shopee;2;250,29;Concluído;500,58;2025-10
+PED-20250352;2025-10-29;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1048;Belém - PA;Shopee;2;123,44;Concluído;246,88;2025-10
+PED-20250353;2025-10-29;Impressora Multifuncional HP;Informática;CLI-1220;Goiânia - GO;Mercado Livre;3;681,95;Concluído;2045,85;2025-10
+PED-20250354;2025-10-30;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1290;Rio de Janeiro - RJ;Loja Física;3;130,91;Concluído;392,73;2025-10
+PED-20250355;2025-10-31;Notebook Dell Inspiron 15;Informática;CLI-1236;Vitória - ES;Mercado Livre;1;3544,06;Cancelado;3544,06;2025-10
+PED-20250356;2025-11-01;Teclado Mecânico Redragon;Informática;CLI-1068;Brasília - DF;Loja Física;3;242,46;Concluído;727,38;2025-11
+PED-20250357;2025-11-01;SSD Kingston NV2 1TB;Informática;CLI-1191;Goiânia - GO;Mercado Livre;2;409,52;Concluído;819,04;2025-11
+PED-20250358;2025-11-02;Mochila para Notebook 15.6;Acessórios;CLI-1049;Fortaleza - CE;Mercado Livre;1;141,16;Concluído;141,16;2025-11
+PED-20250359;2025-11-02;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1176;Porto Alegre - RS;Mercado Livre;3;114,02;Cancelado;342,06;2025-11
+PED-20250360;2025-11-04;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1046;Goiânia - GO;Mercado Livre;2;340,42;Concluído;680,84;2025-11
+PED-20250361;2025-11-05;Mochila para Notebook 15.6;Acessórios;CLI-1069;João Pessoa - PB;Mercado Livre;2;142,8;Concluído;285,6;2025-11
+PED-20250362;2025-11-10;Impressora Multifuncional HP;Informática;CLI-1226;Campinas - SP;Shopee;1;699,34;Concluído;699,34;2025-11
+PED-20250363;2025-11-10;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1045;Florianópolis - SC;Mercado Livre;3;124,22;Concluído;372,66;2025-11
+PED-20250364;2025-11-12;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1072;Maceió - AL;Mercado Livre;1;371,97;Concluído;371,97;2025-11
+PED-20250365;2025-11-12;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1014;Campo Grande - MS;Mercado Livre;3;58,61;Concluído;175,83;2025-11
+PED-20250366;2025-11-14;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1201;Fortaleza - CE;Loja Física;1;58,03;Concluído;58,03;2025-11
+PED-20250367;2025-11-17;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1256;São Paulo - SP;Loja Física;2;172,93;Concluído;345,86;2025-11
+PED-20250368;2025-11-19;Smartwatch Amazfit Bip;Eletrônicos;CLI-1292;Natal - RN;Mercado Livre;1;480,64;Concluído;480,64;2025-11
+PED-20250369;2025-11-19;Notebook Dell Inspiron 15;Informática;CLI-1008;Florianópolis - SC;Mercado Livre;1;3530,48;Concluído;3530,48;2025-11
+PED-20250370;2025-11-21;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1257;Cuiabá - MT;Mercado Livre;2;151,83;Concluído;303,66;2025-11
+PED-20250371;2025-11-22;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1043;Porto Alegre - RS;Mercado Livre;1;57,82;Concluído;57,82;2025-11
+PED-20250372;2025-11-23;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1325;Goiânia - GO;Shopee;2;148,26;Concluído;296,52;2025-11
+PED-20250373;2025-11-26;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1045;Rio de Janeiro - RJ;Shopee;4;438,71;Concluído;1754,84;2025-11
+PED-20250374;2025-11-26;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1071;Campo Grande - MS;Loja Física;2;269,25;Concluído;538,5;2025-11
+PED-20250375;2025-11-27;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1065;Curitiba - PR;Shopee;2;144,91;Concluído;289,82;2025-11
+PED-20250376;2025-11-27;SSD Kingston NV2 1TB;Informática;CLI-1140;Belo Horizonte - MG;Loja Física;1;432,9;Concluído;432,9;2025-11
+PED-20250377;2025-12-01;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1029;Brasília - DF;Mercado Livre;1;180,09;Concluído;180,09;2025-12
+PED-20250378;2025-12-01;Impressora Multifuncional HP;Informática;CLI-1060;São Paulo - SP;Mercado Livre;1;701,0;Concluído;701,0;2025-12
+PED-20250379;2025-12-02;Mouse Sem Fio Logitech;Acessórios;CLI-1197;Rio de Janeiro - RJ;Loja Física;4;119,56;Concluído;478,24;2025-12
+PED-20250380;2025-12-04;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1128;Belo Horizonte - MG;Mercado Livre;1;116,6;Concluído;116,6;2025-12
+PED-20250381;2025-12-04;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1345;Rio de Janeiro - RJ;Loja Física;4;144,19;Concluído;576,76;2025-12
+PED-20250382;2025-12-04;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1145;Vitória - ES;Mercado Livre;2;363,09;Concluído;726,18;2025-12
+PED-20250383;2025-12-05;SSD Kingston NV2 1TB;Informática;CLI-1289;Belém - PA;Mercado Livre;2;407,43;Concluído;814,86;2025-12
+PED-20250384;2025-12-06;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1101;Porto Alegre - RS;Shopee;2;125,87;Concluído;251,74;2025-12
+PED-20250385;2025-12-06;Teclado Mecânico Redragon;Informática;CLI-1278;Manaus - AM;Loja Física;1;238,0;Concluído;238,0;2025-12
+PED-20250386;2025-12-07;Teclado Mecânico Redragon;Informática;CLI-1158;Natal - RN;Mercado Livre;1;258,62;Concluído;258,62;2025-12
+PED-20250387;2025-12-08;Monitor LG UltraWide 29;Informática;CLI-1048;Campinas - SP;Loja Física;1;1326,49;Concluído;1326,49;2025-12
+PED-20250388;2025-12-08;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1044;Florianópolis - SC;Shopee;2;396,99;Concluído;793,98;2025-12
+PED-20250389;2025-12-08;Impressora Multifuncional HP;Informática;CLI-1223;Manaus - AM;Mercado Livre;2;693,67;Concluído;1387,34;2025-12
+PED-20250390;2025-12-10;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1140;João Pessoa - PB;Mercado Livre;1;215,9;Cancelado;215,9;2025-12
+PED-20250391;2025-12-10;Monitor LG UltraWide 29;Informática;CLI-1231;Recife - PE;Shopee;1;1247,77;Concluído;1247,77;2025-12
+PED-20250392;2025-12-12;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1062;Maceió - AL;Mercado Livre;1;219,09;Concluído;219,09;2025-12
+PED-20250393;2025-12-12;Monitor LG UltraWide 29;Informática;CLI-1168;Florianópolis - SC;Loja Física;1;1342,64;Concluído;1342,64;2025-12
+PED-20250394;2025-12-12;LEGO Classic Caixa Criativa;Brinquedos;CLI-1134;Vitória - ES;Loja Física;3;203,44;Concluído;610,32;2025-12
+PED-20250395;2025-12-12;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1237;Rio de Janeiro - RJ;Mercado Livre;1;58,4;Concluído;58,4;2025-12
+PED-20250396;2025-12-14;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1206;João Pessoa - PB;Shopee;1;43,64;Concluído;43,64;2025-12
+PED-20250397;2025-12-14;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1039;Vitória - ES;Loja Física;1;156,16;Concluído;156,16;2025-12
+PED-20250398;2025-12-14;Mouse Sem Fio Logitech;Acessórios;CLI-1170;João Pessoa - PB;Mercado Livre;1;124,76;Cancelado;124,76;2025-12
+PED-20250399;2025-12-14;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1196;Salvador - BA;Mercado Livre;2;179,83;Concluído;359,66;2025-12
+PED-20250400;2025-12-15;Smartwatch Amazfit Bip;Eletrônicos;CLI-1077;Goiânia - GO;Mercado Livre;1;496,31;Concluído;496,31;2025-12
+PED-20250401;2025-12-15;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1246;Recife - PE;Mercado Livre;1;186,79;Concluído;186,79;2025-12
+PED-20250402;2025-12-16;Boneca Barbie Profissões;Brinquedos;CLI-1279;Belém - PA;Shopee;2;91,08;Cancelado;182,16;2025-12
+PED-20250403;2025-12-20;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1177;Salvador - BA;Mercado Livre;4;298,06;Concluído;1192,24;2025-12
+PED-20250404;2025-12-23;SSD Kingston NV2 1TB;Informática;CLI-1016;Natal - RN;Mercado Livre;3;424,08;Concluído;1272,24;2025-12
+PED-20250405;2025-12-24;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1120;Brasília - DF;Shopee;5;153,9;Concluído;769,5;2025-12
+PED-20250406;2025-12-25;LEGO Classic Caixa Criativa;Brinquedos;CLI-1113;Salvador - BA;Mercado Livre;2;205,18;Cancelado;410,36;2025-12
+PED-20250407;2025-12-26;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1184;João Pessoa - PB;Shopee;4;45,42;Concluído;181,68;2025-12
+PED-20250408;2025-12-27;Boneca Barbie Profissões;Brinquedos;CLI-1097;Cuiabá - MT;Loja Física;3;90,47;Concluído;271,41;2025-12
+PED-20250409;2025-12-31;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1047;Natal - RN;Mercado Livre;1;279,63;Concluído;279,63;2025-12
+PED-20250410;2025-12-31;SSD Kingston NV2 1TB;Informática;CLI-1104;Manaus - AM;Mercado Livre;3;437,55;Concluído;1312,65;2025-12
+PED-20250411;2026-01-02;Notebook Dell Inspiron 15;Informática;CLI-1073;Belo Horizonte - MG;Loja Física;2;3376,6;Concluído;6753,2;2026-01
+PED-20250412;2026-01-02;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1173;Campinas - SP;Mercado Livre;1;382,26;Concluído;382,26;2026-01
+PED-20250413;2026-01-04;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1288;Fortaleza - CE;Shopee;2;212,74;Cancelado;425,48;2026-01
+PED-20250414;2026-01-04;Boneca Barbie Profissões;Brinquedos;CLI-1151;João Pessoa - PB;Loja Física;1;88,81;Concluído;88,81;2026-01
+PED-20250415;2026-01-05;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1309;João Pessoa - PB;Shopee;1;276,34;Concluído;276,34;2026-01
+PED-20250416;2026-01-08;Teclado Mecânico Redragon;Informática;CLI-1040;Belo Horizonte - MG;Mercado Livre;1;240,92;Cancelado;240,92;2026-01
+PED-20250417;2026-01-08;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1108;Curitiba - PR;Mercado Livre;1;360,48;Concluído;360,48;2026-01
+PED-20250418;2026-01-08;Notebook Dell Inspiron 15;Informática;CLI-1215;Florianópolis - SC;Shopee;5;3459,98;Cancelado;17299,9;2026-01
+PED-20250419;2026-01-08;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1246;Fortaleza - CE;Shopee;2;128,28;Concluído;256,56;2026-01
+PED-20250420;2026-01-09;Mochila para Notebook 15.6;Acessórios;CLI-1018;Belo Horizonte - MG;Loja Física;1;133,07;Concluído;133,07;2026-01
+PED-20250421;2026-01-09;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1083;Belo Horizonte - MG;Loja Física;2;290,76;Concluído;581,52;2026-01
+PED-20250422;2026-01-09;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1248;Maceió - AL;Shopee;2;136,2;Concluído;272,4;2026-01
+PED-20250423;2026-01-10;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1170;Cuiabá - MT;Shopee;1;438,51;Concluído;438,51;2026-01
+PED-20250424;2026-01-11;Smartwatch Amazfit Bip;Eletrônicos;CLI-1050;Porto Alegre - RS;Loja Física;1;488,89;Concluído;488,89;2026-01
+PED-20250425;2026-01-12;SSD Kingston NV2 1TB;Informática;CLI-1045;Recife - PE;Shopee;1;399,16;Concluído;399,16;2026-01
+PED-20250426;2026-01-14;Notebook Dell Inspiron 15;Informática;CLI-1327;Goiânia - GO;Loja Física;1;3397,34;Concluído;3397,34;2026-01
+PED-20250427;2026-01-15;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1339;Belém - PA;Mercado Livre;1;179,7;Concluído;179,7;2026-01
+PED-20250428;2026-01-15;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1023;Brasília - DF;Mercado Livre;1;213,01;Concluído;213,01;2026-01
+PED-20250429;2026-01-19;LEGO Classic Caixa Criativa;Brinquedos;CLI-1342;Campinas - SP;Loja Física;1;192,93;Concluído;192,93;2026-01
+PED-20250430;2026-01-20;Boneca Barbie Profissões;Brinquedos;CLI-1199;Natal - RN;Shopee;3;90,38;Concluído;271,14;2026-01
+PED-20250431;2026-01-20;Boneca Barbie Profissões;Brinquedos;CLI-1041;João Pessoa - PB;Mercado Livre;1;89,69;Concluído;89,69;2026-01
+PED-20250432;2026-01-20;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1318;Salvador - BA;Mercado Livre;1;60,96;Cancelado;60,96;2026-01
+PED-20250433;2026-01-21;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1217;Porto Alegre - RS;Mercado Livre;1;43,32;Concluído;43,32;2026-01
+PED-20250434;2026-01-21;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1035;Brasília - DF;Shopee;1;147,2;Concluído;147,2;2026-01
+PED-20250435;2026-01-21;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1007;Campinas - SP;Shopee;2;124,9;Concluído;249,8;2026-01
+PED-20250436;2026-01-22;Teclado Mecânico Redragon;Informática;CLI-1291;Curitiba - PR;Loja Física;2;241,14;Concluído;482,28;2026-01
+PED-20250437;2026-01-22;LEGO Classic Caixa Criativa;Brinquedos;CLI-1275;Natal - RN;Mercado Livre;3;205,61;Concluído;616,83;2026-01
+PED-20250438;2026-01-23;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1089;Florianópolis - SC;Shopee;1;59,74;Concluído;59,74;2026-01
+PED-20250439;2026-01-23;Teclado Mecânico Redragon;Informática;CLI-1170;Brasília - DF;Shopee;2;259,64;Concluído;519,28;2026-01
+PED-20250440;2026-01-24;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1156;Curitiba - PR;Loja Física;1;2360,1;Concluído;2360,1;2026-01
+PED-20250441;2026-01-25;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1227;Maceió - AL;Shopee;2;44,1;Concluído;88,2;2026-01
+PED-20250442;2026-01-25;Monitor LG UltraWide 29;Informática;CLI-1209;Rio de Janeiro - RJ;Loja Física;2;1291,43;Concluído;2582,86;2026-01
+PED-20250443;2026-01-27;Boneca Barbie Profissões;Brinquedos;CLI-1260;João Pessoa - PB;Shopee;1;85,99;Concluído;85,99;2026-01
+PED-20250444;2026-01-27;Monitor LG UltraWide 29;Informática;CLI-1103;Belém - PA;Shopee;3;1259,09;Concluído;3777,27;2026-01
+PED-20250445;2026-01-28;Hub USB-C 7 em 1;Acessórios;CLI-1238;São Paulo - SP;Mercado Livre;1;157,79;Concluído;157,79;2026-01
+PED-20250446;2026-01-28;Hub USB-C 7 em 1;Acessórios;CLI-1229;Belém - PA;Shopee;1;159,72;Concluído;159,72;2026-01
+PED-20250447;2026-01-28;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1133;Florianópolis - SC;Mercado Livre;2;289,35;Concluído;578,7;2026-01
+PED-20250448;2026-01-28;Monitor LG UltraWide 29;Informática;CLI-1110;Brasília - DF;Shopee;3;1344,96;Concluído;4034,88;2026-01
+PED-20250449;2026-01-29;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1350;Maceió - AL;Shopee;1;275,99;Cancelado;275,99;2026-01
+PED-20250450;2026-01-31;Monitor LG UltraWide 29;Informática;CLI-1157;Florianópolis - SC;Mercado Livre;2;1266,84;Concluído;2533,68;2026-01
+PED-20250451;2026-01-31;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1239;João Pessoa - PB;Shopee;1;369,6;Concluído;369,6;2026-01
+PED-20250452;2026-02-01;Notebook Dell Inspiron 15;Informática;CLI-1340;Maceió - AL;Shopee;5;3503,93;Concluído;17519,65;2026-02
+PED-20250453;2026-02-01;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1056;Manaus - AM;Mercado Livre;1;146,88;Concluído;146,88;2026-02
+PED-20250454;2026-02-02;Smartwatch Amazfit Bip;Eletrônicos;CLI-1334;Rio de Janeiro - RJ;Shopee;1;506,79;Concluído;506,79;2026-02
+PED-20250455;2026-02-02;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1349;Goiânia - GO;Shopee;1;121,82;Concluído;121,82;2026-02
+PED-20250456;2026-02-02;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1019;Manaus - AM;Loja Física;2;375,38;Cancelado;750,76;2026-02
+PED-20250457;2026-02-04;Suporte Articulado para Monitor;Acessórios;CLI-1244;Salvador - BA;Shopee;4;192,53;Concluído;770,12;2026-02
+PED-20250458;2026-02-05;Boneca Barbie Profissões;Brinquedos;CLI-1242;Salvador - BA;Loja Física;1;88,05;Concluído;88,05;2026-02
+PED-20250459;2026-02-05;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1115;Manaus - AM;Shopee;2;2332,37;Concluído;4664,74;2026-02
+PED-20250460;2026-02-05;Smartwatch Amazfit Bip;Eletrônicos;CLI-1238;João Pessoa - PB;Loja Física;3;503,27;Concluído;1509,81;2026-02
+PED-20250461;2026-02-05;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1100;Goiânia - GO;Mercado Livre;1;57,33;Concluído;57,33;2026-02
+PED-20250462;2026-02-06;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1078;João Pessoa - PB;Mercado Livre;1;362,88;Concluído;362,88;2026-02
+PED-20250463;2026-02-06;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1093;Salvador - BA;Shopee;2;450,57;Concluído;901,14;2026-02
+PED-20250464;2026-02-07;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1141;Salvador - BA;Shopee;1;2280,18;Concluído;2280,18;2026-02
+PED-20250465;2026-02-07;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1223;Florianópolis - SC;Loja Física;2;336,93;Concluído;673,86;2026-02
+PED-20250466;2026-02-08;Notebook Dell Inspiron 15;Informática;CLI-1192;Campo Grande - MS;Shopee;4;3511,72;Cancelado;14046,88;2026-02
+PED-20250467;2026-02-09;Mouse Sem Fio Logitech;Acessórios;CLI-1321;Goiânia - GO;Loja Física;2;122,02;Concluído;244,04;2026-02
+PED-20250468;2026-02-11;Mouse Sem Fio Logitech;Acessórios;CLI-1302;Goiânia - GO;Mercado Livre;1;118,5;Concluído;118,5;2026-02
+PED-20250469;2026-02-11;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1173;Natal - RN;Mercado Livre;1;292,69;Concluído;292,69;2026-02
+PED-20250470;2026-02-12;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1207;Recife - PE;Loja Física;1;270,52;Concluído;270,52;2026-02
+PED-20250471;2026-02-12;Impressora Multifuncional HP;Informática;CLI-1064;Brasília - DF;Mercado Livre;1;689,32;Concluído;689,32;2026-02
+PED-20250472;2026-02-13;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1025;Curitiba - PR;Mercado Livre;2;57,2;Concluído;114,4;2026-02
+PED-20250473;2026-02-15;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1281;São Paulo - SP;Mercado Livre;1;177,75;Concluído;177,75;2026-02
+PED-20250474;2026-02-17;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1340;Campinas - SP;Shopee;1;385,13;Concluído;385,13;2026-02
+PED-20250475;2026-02-18;Impressora Multifuncional HP;Informática;CLI-1061;Maceió - AL;Shopee;1;704,07;Concluído;704,07;2026-02
+PED-20250476;2026-02-19;Hub USB-C 7 em 1;Acessórios;CLI-1104;Cuiabá - MT;Mercado Livre;1;165,2;Concluído;165,2;2026-02
+PED-20250477;2026-02-19;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1247;Curitiba - PR;Shopee;1;467,64;Concluído;467,64;2026-02
+PED-20250478;2026-02-19;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1047;Brasília - DF;Shopee;2;115,69;Concluído;231,38;2026-02
+PED-20250479;2026-02-20;Mochila para Notebook 15.6;Acessórios;CLI-1152;Rio de Janeiro - RJ;Loja Física;1;145,79;Concluído;145,79;2026-02
+PED-20250480;2026-02-21;Smartwatch Amazfit Bip;Eletrônicos;CLI-1161;Rio de Janeiro - RJ;Loja Física;1;514,05;Concluído;514,05;2026-02
+PED-20250481;2026-02-22;Monitor LG UltraWide 29;Informática;CLI-1088;Brasília - DF;Loja Física;1;1320,22;Cancelado;1320,22;2026-02
+PED-20250482;2026-02-23;SSD Kingston NV2 1TB;Informática;CLI-1094;Florianópolis - SC;Shopee;1;433,23;Concluído;433,23;2026-02
+PED-20250483;2026-02-24;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1086;Salvador - BA;Mercado Livre;1;182,58;Concluído;182,58;2026-02
+PED-20250484;2026-02-24;Teclado Mecânico Redragon;Informática;CLI-1248;Florianópolis - SC;Mercado Livre;3;260,18;Concluído;780,54;2026-02
+PED-20250485;2026-02-26;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1067;Vitória - ES;Loja Física;1;123,78;Concluído;123,78;2026-02
+PED-20250486;2026-02-26;Notebook Dell Inspiron 15;Informática;CLI-1161;João Pessoa - PB;Shopee;1;3416,47;Concluído;3416,47;2026-02
+PED-20250487;2026-02-26;Boneca Barbie Profissões;Brinquedos;CLI-1343;Maceió - AL;Shopee;3;94,2;Concluído;282,6;2026-02
+PED-20250488;2026-03-03;Teclado Mecânico Redragon;Informática;CLI-1128;Porto Alegre - RS;Shopee;1;253,94;Concluído;253,94;2026-03
+PED-20250489;2026-03-04;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1330;Natal - RN;Shopee;4;57,23;Concluído;228,92;2026-03
+PED-20250490;2026-03-08;Mouse Sem Fio Logitech;Acessórios;CLI-1165;Fortaleza - CE;Mercado Livre;1;122,91;Cancelado;122,91;2026-03
+PED-20250491;2026-03-11;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1121;Belo Horizonte - MG;Shopee;1;118,74;Concluído;118,74;2026-03
+PED-20250492;2026-03-11;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1255;Rio de Janeiro - RJ;Mercado Livre;2;176,59;Concluído;353,18;2026-03
+PED-20250493;2026-03-11;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1047;Campo Grande - MS;Shopee;2;56,91;Cancelado;113,82;2026-03
+PED-20250494;2026-03-12;Boneca Barbie Profissões;Brinquedos;CLI-1234;Fortaleza - CE;Mercado Livre;4;91,29;Concluído;365,16;2026-03
+PED-20250495;2026-03-13;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1318;Vitória - ES;Mercado Livre;2;221,22;Concluído;442,44;2026-03
+PED-20250496;2026-03-14;Notebook Dell Inspiron 15;Informática;CLI-1114;Goiânia - GO;Shopee;1;3590,66;Concluído;3590,66;2026-03
+PED-20250497;2026-03-14;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1055;Campinas - SP;Mercado Livre;1;59,14;Concluído;59,14;2026-03
+PED-20250498;2026-03-15;SSD Kingston NV2 1TB;Informática;CLI-1097;Recife - PE;Mercado Livre;1;424,66;Concluído;424,66;2026-03
+PED-20250499;2026-03-17;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1024;Vitória - ES;Shopee;4;2460,69;Concluído;9842,76;2026-03
+PED-20250500;2026-03-18;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1069;Cuiabá - MT;Shopee;5;303,12;Concluído;1515,6;2026-03
+PED-20250501;2026-03-18;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1261;Salvador - BA;Shopee;2;289,41;Cancelado;578,82;2026-03
+PED-20250502;2026-03-20;Mouse Sem Fio Logitech;Acessórios;CLI-1308;Campinas - SP;Loja Física;2;118,55;Concluído;237,1;2026-03
+PED-20250503;2026-03-21;Boneca Barbie Profissões;Brinquedos;CLI-1176;Campinas - SP;Mercado Livre;5;87,86;Concluído;439,3;2026-03
+PED-20250504;2026-03-21;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1281;Recife - PE;Loja Física;3;58,7;Concluído;176,1;2026-03
+PED-20250505;2026-03-22;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1149;Salvador - BA;Mercado Livre;2;45,56;Cancelado;91,12;2026-03
+PED-20250506;2026-03-23;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1166;João Pessoa - PB;Shopee;2;61,06;Concluído;122,12;2026-03
+PED-20250507;2026-03-23;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1274;Campo Grande - MS;Loja Física;1;121,99;Concluído;121,99;2026-03
+PED-20250508;2026-03-25;Notebook Dell Inspiron 15;Informática;CLI-1028;Salvador - BA;Shopee;2;3458,21;Concluído;6916,42;2026-03
+PED-20250509;2026-03-26;Smartwatch Amazfit Bip;Eletrônicos;CLI-1032;Rio de Janeiro - RJ;Shopee;2;481,36;Concluído;962,72;2026-03
+PED-20250510;2026-03-26;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1346;Cuiabá - MT;Shopee;2;363,93;Concluído;727,86;2026-03
+PED-20250511;2026-03-27;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1148;Campinas - SP;Mercado Livre;2;459,5;Concluído;919,0;2026-03
+PED-20250512;2026-03-29;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1129;Vitória - ES;Loja Física;1;124,1;Concluído;124,1;2026-03
+PED-20250513;2026-03-29;Hub USB-C 7 em 1;Acessórios;CLI-1280;Recife - PE;Shopee;2;163,98;Concluído;327,96;2026-03
+PED-20250514;2026-03-29;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1350;Curitiba - PR;Shopee;1;366,77;Cancelado;366,77;2026-03
+PED-20250515;2026-03-31;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1285;São Paulo - SP;Loja Física;1;347,4;Concluído;347,4;2026-03
+PED-20250516;2026-03-31;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1080;Maceió - AL;Shopee;1;386,95;Cancelado;386,95;2026-03
+PED-20250517;2026-04-01;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1282;Fortaleza - CE;Mercado Livre;1;389,99;Concluído;389,99;2026-04
+PED-20250518;2026-04-01;Suporte Articulado para Monitor;Acessórios;CLI-1259;Belém - PA;Mercado Livre;1;181,7;Concluído;181,7;2026-04
+PED-20250519;2026-04-01;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1170;Campo Grande - MS;Shopee;1;45,74;Concluído;45,74;2026-04
+PED-20250520;2026-04-02;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1333;Maceió - AL;Mercado Livre;1;299,28;Concluído;299,28;2026-04
+PED-20250521;2026-04-02;Boneca Barbie Profissões;Brinquedos;CLI-1350;Curitiba - PR;Shopee;3;94,03;Concluído;282,09;2026-04
+PED-20250522;2026-04-03;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1145;Campo Grande - MS;Shopee;1;220,78;Concluído;220,78;2026-04
+PED-20250523;2026-04-04;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1152;Curitiba - PR;Shopee;3;119,74;Concluído;359,22;2026-04
+PED-20250524;2026-04-05;Suporte Articulado para Monitor;Acessórios;CLI-1321;Campinas - SP;Shopee;1;190,53;Concluído;190,53;2026-04
+PED-20250525;2026-04-05;Monitor LG UltraWide 29;Informática;CLI-1223;Porto Alegre - RS;Shopee;2;1303,9;Cancelado;2607,8;2026-04
+PED-20250526;2026-04-06;Teclado Mecânico Redragon;Informática;CLI-1020;Cuiabá - MT;Shopee;1;255,32;Concluído;255,32;2026-04
+PED-20250527;2026-04-06;Impressora Multifuncional HP;Informática;CLI-1133;Manaus - AM;Mercado Livre;1;711,16;Concluído;711,16;2026-04
+PED-20250528;2026-04-06;Teclado Mecânico Redragon;Informática;CLI-1274;João Pessoa - PB;Mercado Livre;1;254,23;Concluído;254,23;2026-04
+PED-20250529;2026-04-07;Notebook Dell Inspiron 15;Informática;CLI-1258;Belo Horizonte - MG;Mercado Livre;1;3450,1;Concluído;3450,1;2026-04
+PED-20250530;2026-04-07;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1339;Florianópolis - SC;Mercado Livre;1;374,51;Concluído;374,51;2026-04
+PED-20250531;2026-04-09;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1074;Belém - PA;Loja Física;1;156,8;Cancelado;156,8;2026-04
+PED-20250532;2026-04-12;Impressora Multifuncional HP;Informática;CLI-1073;Cuiabá - MT;Shopee;1;714,82;Concluído;714,82;2026-04
+PED-20250533;2026-04-14;LEGO Classic Caixa Criativa;Brinquedos;CLI-1177;Porto Alegre - RS;Loja Física;1;196,0;Cancelado;196,0;2026-04
+PED-20250534;2026-04-15;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1130;Rio de Janeiro - RJ;Shopee;1;43,74;Concluído;43,74;2026-04
+PED-20250535;2026-04-16;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1038;João Pessoa - PB;Mercado Livre;1;121,63;Concluído;121,63;2026-04
+PED-20250536;2026-04-16;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1344;Recife - PE;Shopee;2;216,76;Concluído;433,52;2026-04
+PED-20250537;2026-04-17;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1316;João Pessoa - PB;Mercado Livre;2;377,13;Concluído;754,26;2026-04
+PED-20250538;2026-04-17;Smartwatch Amazfit Bip;Eletrônicos;CLI-1087;Campinas - SP;Mercado Livre;1;521,89;Concluído;521,89;2026-04
+PED-20250539;2026-04-18;Smartwatch Amazfit Bip;Eletrônicos;CLI-1170;Goiânia - GO;Mercado Livre;3;480,75;Concluído;1442,25;2026-04
+PED-20250540;2026-04-18;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1331;Porto Alegre - RS;Loja Física;2;278,56;Concluído;557,12;2026-04
+PED-20250541;2026-04-18;Boneca Barbie Profissões;Brinquedos;CLI-1321;Campo Grande - MS;Mercado Livre;1;87,77;Concluído;87,77;2026-04
+PED-20250542;2026-04-19;Impressora Multifuncional HP;Informática;CLI-1303;Cuiabá - MT;Mercado Livre;1;694,44;Concluído;694,44;2026-04
+PED-20250543;2026-04-19;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1115;Porto Alegre - RS;Loja Física;3;452,84;Concluído;1358,52;2026-04
+PED-20250544;2026-04-20;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1204;Maceió - AL;Mercado Livre;1;290,2;Concluído;290,2;2026-04
+PED-20250545;2026-04-20;Suporte Articulado para Monitor;Acessórios;CLI-1082;Porto Alegre - RS;Shopee;1;183,07;Cancelado;183,07;2026-04
+PED-20250546;2026-04-21;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1250;Recife - PE;Mercado Livre;1;209,79;Concluído;209,79;2026-04
+PED-20250547;2026-04-21;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1233;Curitiba - PR;Shopee;3;148,22;Concluído;444,66;2026-04
+PED-20250548;2026-04-21;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1135;Florianópolis - SC;Mercado Livre;2;154,92;Concluído;309,84;2026-04
+PED-20250549;2026-04-22;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1040;Campo Grande - MS;Loja Física;1;131,89;Concluído;131,89;2026-04
+PED-20250550;2026-04-22;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1177;Campo Grande - MS;Shopee;1;226,88;Concluído;226,88;2026-04
+PED-20250551;2026-04-22;Mochila para Notebook 15.6;Acessórios;CLI-1040;Salvador - BA;Mercado Livre;1;134,35;Concluído;134,35;2026-04
+PED-20250552;2026-04-26;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1061;Curitiba - PR;Mercado Livre;2;132,72;Concluído;265,44;2026-04
+PED-20250553;2026-04-26;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1303;Rio de Janeiro - RJ;Mercado Livre;1;179,52;Concluído;179,52;2026-04
+PED-20250554;2026-04-29;Suporte Articulado para Monitor;Acessórios;CLI-1069;Rio de Janeiro - RJ;Shopee;2;191,65;Concluído;383,3;2026-04
+PED-20250555;2026-04-30;Hub USB-C 7 em 1;Acessórios;CLI-1265;São Paulo - SP;Shopee;4;166,65;Concluído;666,6;2026-04
+PED-20250556;2026-04-30;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1311;Campinas - SP;Mercado Livre;5;2331,01;Concluído;11655,05;2026-04
+PED-20250557;2026-05-03;Boneca Barbie Profissões;Brinquedos;CLI-1094;Manaus - AM;Mercado Livre;2;92,55;Concluído;185,1;2026-05
+PED-20250558;2026-05-03;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1118;Campo Grande - MS;Mercado Livre;1;292,53;Concluído;292,53;2026-05
+PED-20250559;2026-05-04;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1311;Rio de Janeiro - RJ;Shopee;1;123,81;Concluído;123,81;2026-05
+PED-20250560;2026-05-05;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1048;São Paulo - SP;Shopee;1;61,41;Concluído;61,41;2026-05
+PED-20250561;2026-05-05;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1023;Natal - RN;Loja Física;2;287,6;Concluído;575,2;2026-05
+PED-20250562;2026-05-07;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1295;Fortaleza - CE;Shopee;1;221,86;Concluído;221,86;2026-05
+PED-20250563;2026-05-07;SSD Kingston NV2 1TB;Informática;CLI-1279;São Paulo - SP;Shopee;1;424,13;Concluído;424,13;2026-05
+PED-20250564;2026-05-08;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1004;Campinas - SP;Loja Física;1;57,61;Concluído;57,61;2026-05
+PED-20250565;2026-05-08;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1334;João Pessoa - PB;Shopee;2;2316,18;Concluído;4632,36;2026-05
+PED-20250566;2026-05-11;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1349;Cuiabá - MT;Shopee;1;126,98;Concluído;126,98;2026-05
+PED-20250567;2026-05-12;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1285;Florianópolis - SC;Shopee;1;453,04;Cancelado;453,04;2026-05
+PED-20250568;2026-05-12;Mouse Sem Fio Logitech;Acessórios;CLI-1229;Campo Grande - MS;Mercado Livre;2;122,87;Cancelado;245,74;2026-05
+PED-20250569;2026-05-12;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1315;São Paulo - SP;Mercado Livre;2;226,52;Concluído;453,04;2026-05
+PED-20250570;2026-05-14;Monitor LG UltraWide 29;Informática;CLI-1308;Belo Horizonte - MG;Mercado Livre;1;1295,32;Concluído;1295,32;2026-05
+PED-20250571;2026-05-14;LEGO Classic Caixa Criativa;Brinquedos;CLI-1206;Maceió - AL;Shopee;2;204,39;Concluído;408,78;2026-05
+PED-20250572;2026-05-15;Monitor LG UltraWide 29;Informática;CLI-1225;Campo Grande - MS;Loja Física;1;1317,22;Concluído;1317,22;2026-05
+PED-20250573;2026-05-16;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1307;Rio de Janeiro - RJ;Shopee;1;266,85;Concluído;266,85;2026-05
+PED-20250574;2026-05-17;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1081;Florianópolis - SC;Mercado Livre;1;284,24;Concluído;284,24;2026-05
+PED-20250575;2026-05-18;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1008;Goiânia - GO;Mercado Livre;2;281,21;Concluído;562,42;2026-05
+PED-20250576;2026-05-18;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1142;Florianópolis - SC;Shopee;1;58,99;Cancelado;58,99;2026-05
+PED-20250577;2026-05-19;LEGO Classic Caixa Criativa;Brinquedos;CLI-1209;Manaus - AM;Shopee;1;195,12;Concluído;195,12;2026-05
+PED-20250578;2026-05-20;Impressora Multifuncional HP;Informática;CLI-1276;Florianópolis - SC;Shopee;3;720,47;Concluído;2161,41;2026-05
+PED-20250579;2026-05-20;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1174;João Pessoa - PB;Shopee;5;123,14;Concluído;615,7;2026-05
+PED-20250580;2026-05-21;Teclado Mecânico Redragon;Informática;CLI-1035;Fortaleza - CE;Mercado Livre;1;240,31;Concluído;240,31;2026-05
+PED-20250581;2026-05-21;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1265;Goiânia - GO;Mercado Livre;1;396,26;Concluído;396,26;2026-05
+PED-20250582;2026-05-21;Teclado Mecânico Redragon;Informática;CLI-1176;Belém - PA;Shopee;1;254,24;Cancelado;254,24;2026-05
+PED-20250583;2026-05-23;Suporte Articulado para Monitor;Acessórios;CLI-1350;Fortaleza - CE;Shopee;4;185,51;Concluído;742,04;2026-05
+PED-20250584;2026-05-23;Hub USB-C 7 em 1;Acessórios;CLI-1104;Curitiba - PR;Mercado Livre;3;155,21;Concluído;465,63;2026-05
+PED-20250585;2026-05-24;Notebook Dell Inspiron 15;Informática;CLI-1340;Rio de Janeiro - RJ;Loja Física;1;3561,43;Concluído;3561,43;2026-05
+PED-20250586;2026-05-25;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1253;Brasília - DF;Shopee;3;222,55;Cancelado;667,65;2026-05
+PED-20250587;2026-05-25;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1262;Rio de Janeiro - RJ;Shopee;1;481,23;Concluído;481,23;2026-05
+PED-20250588;2026-05-26;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1277;Salvador - BA;Loja Física;1;119,64;Concluído;119,64;2026-05
+PED-20250589;2026-05-26;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1236;Florianópolis - SC;Shopee;1;356,84;Concluído;356,84;2026-05
+PED-20250590;2026-05-26;LEGO Classic Caixa Criativa;Brinquedos;CLI-1314;Brasília - DF;Mercado Livre;3;196,41;Concluído;589,23;2026-05
+PED-20250591;2026-05-26;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1095;Belém - PA;Shopee;1;285,35;Concluído;285,35;2026-05
+PED-20250592;2026-05-26;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1093;Curitiba - PR;Shopee;2;370,65;Cancelado;741,3;2026-05
+PED-20250593;2026-05-27;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1196;Natal - RN;Shopee;1;281,45;Concluído;281,45;2026-05
+PED-20250594;2026-05-27;Monitor LG UltraWide 29;Informática;CLI-1069;Manaus - AM;Shopee;5;1288,81;Concluído;6444,05;2026-05
+PED-20250595;2026-05-28;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1291;Recife - PE;Mercado Livre;1;214,42;Concluído;214,42;2026-05
+PED-20250596;2026-05-28;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1050;Cuiabá - MT;Mercado Livre;1;391,85;Concluído;391,85;2026-05
+PED-20250597;2026-05-31;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1211;Recife - PE;Loja Física;1;147,56;Concluído;147,56;2026-05
+PED-20250598;2026-05-31;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1276;Campo Grande - MS;Mercado Livre;1;60,8;Concluído;60,8;2026-05
+PED-20250599;2026-06-01;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1196;Salvador - BA;Loja Física;2;186,91;Concluído;373,82;2026-06
+PED-20250600;2026-06-02;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1293;Manaus - AM;Mercado Livre;1;383,98;Cancelado;383,98;2026-06
+PED-20250601;2026-06-02;Hub USB-C 7 em 1;Acessórios;CLI-1150;Vitória - ES;Mercado Livre;2;156,97;Concluído;313,94;2026-06
+PED-20250602;2026-06-03;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1231;Fortaleza - CE;Mercado Livre;1;130,17;Concluído;130,17;2026-06
+PED-20250603;2026-06-04;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1204;Cuiabá - MT;Loja Física;1;2329,57;Concluído;2329,57;2026-06
+PED-20250604;2026-06-05;Notebook Dell Inspiron 15;Informática;CLI-1269;Porto Alegre - RS;Mercado Livre;2;3594,72;Concluído;7189,44;2026-06
+PED-20250605;2026-06-06;Teclado Mecânico Redragon;Informática;CLI-1127;Campo Grande - MS;Mercado Livre;2;245,14;Concluído;490,28;2026-06
+PED-20250606;2026-06-09;Mouse Sem Fio Logitech;Acessórios;CLI-1183;Cuiabá - MT;Shopee;3;114,33;Concluído;342,99;2026-06
+PED-20250607;2026-06-09;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1277;João Pessoa - PB;Shopee;1;129,18;Concluído;129,18;2026-06
+PED-20250608;2026-06-09;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1274;Belo Horizonte - MG;Shopee;1;293,95;Concluído;293,95;2026-06
+PED-20250609;2026-06-10;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1134;Porto Alegre - RS;Shopee;1;216,95;Concluído;216,95;2026-06
+PED-20250610;2026-06-15;Smartwatch Amazfit Bip;Eletrônicos;CLI-1005;Goiânia - GO;Shopee;2;497,46;Concluído;994,92;2026-06
+PED-20250611;2026-06-16;Teclado Mecânico Redragon;Informática;CLI-1306;Campinas - SP;Mercado Livre;1;257,35;Concluído;257,35;2026-06
+PED-20250612;2026-06-22;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1084;Fortaleza - CE;Loja Física;2;118,64;Concluído;237,28;2026-06
+PED-20250613;2026-06-24;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1123;Brasília - DF;Shopee;1;2380,35;Concluído;2380,35;2026-06
+PED-20250614;2026-06-25;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1212;Curitiba - PR;Mercado Livre;1;133,91;Concluído;133,91;2026-06
+PED-20250615;2026-06-26;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1319;Cuiabá - MT;Mercado Livre;1;288,53;Concluído;288,53;2026-06
+PED-20250616;2026-06-29;Monitor LG UltraWide 29;Informática;CLI-1145;Fortaleza - CE;Shopee;1;1360,36;Concluído;1360,36;2026-06
+PED-20250617;2026-06-30;Monitor LG UltraWide 29;Informática;CLI-1112;Belém - PA;Shopee;1;1235,96;Concluído;1235,96;2026-06
+PED-20250618;2026-07-01;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1075;Natal - RN;Mercado Livre;1;343,96;Concluído;343,96;2026-07
+PED-20250619;2026-07-01;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1129;Fortaleza - CE;Mercado Livre;3;46,78;Concluído;140,34;2026-07
+PED-20250620;2026-07-01;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1018;Recife - PE;Mercado Livre;1;175,35;Concluído;175,35;2026-07
+PED-20250621;2026-07-02;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1160;Cuiabá - MT;Shopee;4;183,16;Concluído;732,64;2026-07
+PED-20250622;2026-07-05;LEGO Classic Caixa Criativa;Brinquedos;CLI-1327;Recife - PE;Mercado Livre;1;194,97;Concluído;194,97;2026-07
+PED-20250623;2026-07-05;Monitor LG UltraWide 29;Informática;CLI-1167;Florianópolis - SC;Shopee;1;1316,26;Concluído;1316,26;2026-07
+PED-20250624;2026-07-05;Mouse Sem Fio Logitech;Acessórios;CLI-1298;Belém - PA;Shopee;2;125,52;Concluído;251,04;2026-07
+PED-20250625;2026-07-08;Monitor LG UltraWide 29;Informática;CLI-1047;Rio de Janeiro - RJ;Loja Física;2;1254,54;Concluído;2509,08;2026-07
+PED-20250626;2026-07-10;SSD Kingston NV2 1TB;Informática;CLI-1275;Cuiabá - MT;Mercado Livre;2;426,07;Concluído;852,14;2026-07
+PED-20250627;2026-07-10;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1011;Rio de Janeiro - RJ;Mercado Livre;2;387,84;Concluído;775,68;2026-07
+PED-20250628;2026-07-10;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1278;Belém - PA;Mercado Livre;2;180,96;Concluído;361,92;2026-07
+PED-20250629;2026-07-10;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1307;Porto Alegre - RS;Mercado Livre;4;370,48;Concluído;1481,92;2026-07
+PED-20250630;2026-07-11;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1278;Florianópolis - SC;Shopee;1;226,92;Concluído;226,92;2026-07
+PED-20250631;2026-07-12;Mouse Sem Fio Logitech;Acessórios;CLI-1187;Cuiabá - MT;Shopee;2;121,34;Concluído;242,68;2026-07
+PED-20250632;2026-07-14;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1255;Campinas - SP;Mercado Livre;2;460,1;Concluído;920,2;2026-07
+PED-20250633;2026-07-15;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1338;Rio de Janeiro - RJ;Mercado Livre;1;2302,14;Concluído;2302,14;2026-07
+PED-20250634;2026-07-16;Mouse Sem Fio Logitech;Acessórios;CLI-1051;Natal - RN;Mercado Livre;1;119,72;Concluído;119,72;2026-07
+PED-20250635;2026-07-17;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1132;São Paulo - SP;Shopee;1;61,11;Concluído;61,11;2026-07
+PED-20250636;2026-07-17;Mochila para Notebook 15.6;Acessórios;CLI-1041;Campinas - SP;Mercado Livre;1;144,95;Concluído;144,95;2026-07
+PED-20250637;2026-07-17;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1137;Belo Horizonte - MG;Loja Física;1;2476,64;Concluído;2476,64;2026-07
+PED-20250638;2026-07-18;Suporte Articulado para Monitor;Acessórios;CLI-1119;Fortaleza - CE;Shopee;1;182,25;Concluído;182,25;2026-07
+PED-20250639;2026-07-18;Boneca Barbie Profissões;Brinquedos;CLI-1286;Belém - PA;Shopee;1;90,43;Concluído;90,43;2026-07
+PED-20250640;2026-07-18;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1086;Salvador - BA;Shopee;2;186,79;Concluído;373,58;2026-07
+PED-20250641;2026-07-19;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1181;Belém - PA;Loja Física;4;59,56;Concluído;238,24;2026-07
+PED-20250642;2026-07-19;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1166;Cuiabá - MT;Mercado Livre;2;185,77;Concluído;371,54;2026-07
+PED-20250643;2026-07-19;Smartwatch Amazfit Bip;Eletrônicos;CLI-1230;Goiânia - GO;Mercado Livre;4;522,04;Concluído;2088,16;2026-07
+PED-20250644;2026-07-20;LEGO Classic Caixa Criativa;Brinquedos;CLI-1155;Manaus - AM;Mercado Livre;1;200,25;Cancelado;200,25;2026-07
+PED-20250645;2026-07-20;SSD Kingston NV2 1TB;Informática;CLI-1262;Rio de Janeiro - RJ;Mercado Livre;2;437,6;Cancelado;875,2;2026-07
+PED-20250646;2026-07-20;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1136;Goiânia - GO;Mercado Livre;1;212,34;Concluído;212,34;2026-07
+PED-20250647;2026-07-20;Impressora Multifuncional HP;Informática;CLI-1112;Salvador - BA;Shopee;2;682,1;Concluído;1364,2;2026-07
+PED-20250648;2026-07-21;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1049;João Pessoa - PB;Shopee;2;299,16;Concluído;598,32;2026-07
+PED-20250649;2026-07-23;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1172;Curitiba - PR;Mercado Livre;1;359,7;Concluído;359,7;2026-07
+PED-20250650;2026-07-24;Suporte Articulado para Monitor;Acessórios;CLI-1325;Rio de Janeiro - RJ;Mercado Livre;2;198,04;Concluído;396,08;2026-07
+PED-20250651;2026-07-24;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1168;Florianópolis - SC;Mercado Livre;1;130,74;Concluído;130,74;2026-07
+PED-20250652;2026-07-26;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1047;Porto Alegre - RS;Mercado Livre;1;292,08;Concluído;292,08;2026-07
+PED-20250653;2026-07-26;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1026;Campinas - SP;Mercado Livre;1;2393,21;Concluído;2393,21;2026-07
+PED-20250654;2026-07-28;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1102;Maceió - AL;Mercado Livre;1;44,91;Concluído;44,91;2026-07
+PED-20250655;2026-07-28;Boneca Barbie Profissões;Brinquedos;CLI-1137;Belo Horizonte - MG;Loja Física;2;87,58;Concluído;175,16;2026-07
+PED-20250656;2026-07-29;Teclado Mecânico Redragon;Informática;CLI-1179;Goiânia - GO;Shopee;1;247,99;Concluído;247,99;2026-07
+PED-20250657;2026-07-29;Hub USB-C 7 em 1;Acessórios;CLI-1227;Fortaleza - CE;Loja Física;2;161,76;Concluído;323,52;2026-07
+PED-20250658;2026-07-31;Hub USB-C 7 em 1;Acessórios;CLI-1044;Porto Alegre - RS;Loja Física;1;154,4;Concluído;154,4;2026-07
+PED-20250659;2026-08-01;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1057;Cuiabá - MT;Mercado Livre;1;2361,4;Concluído;2361,4;2026-08
+PED-20250660;2026-08-01;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1133;São Paulo - SP;Loja Física;1;45,21;Concluído;45,21;2026-08
+PED-20250661;2026-08-03;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1270;Maceió - AL;Mercado Livre;1;301,67;Concluído;301,67;2026-08
+PED-20250662;2026-08-04;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1005;Belém - PA;Shopee;1;2390,59;Concluído;2390,59;2026-08
+PED-20250663;2026-08-10;Notebook Dell Inspiron 15;Informática;CLI-1333;Curitiba - PR;Shopee;1;3427,28;Cancelado;3427,28;2026-08
+PED-20250664;2026-08-11;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1273;Cuiabá - MT;Loja Física;1;392,9;Concluído;392,9;2026-08
+PED-20250665;2026-08-16;Notebook Dell Inspiron 15;Informática;CLI-1272;São Paulo - SP;Shopee;1;3411,49;Concluído;3411,49;2026-08
+PED-20250666;2026-08-17;Smartwatch Amazfit Bip;Eletrônicos;CLI-1155;Rio de Janeiro - RJ;Shopee;1;491,78;Cancelado;491,78;2026-08
+PED-20250667;2026-08-19;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1016;Manaus - AM;Mercado Livre;4;393,8;Cancelado;1575,2;2026-08
+PED-20250668;2026-08-24;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1196;Fortaleza - CE;Loja Física;1;440,08;Concluído;440,08;2026-08
+PED-20250669;2026-08-24;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1219;Cuiabá - MT;Mercado Livre;5;462,35;Cancelado;2311,75;2026-08
+PED-20250670;2026-08-25;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1298;Goiânia - GO;Loja Física;1;45,69;Concluído;45,69;2026-08
+PED-20250671;2026-08-27;Boneca Barbie Profissões;Brinquedos;CLI-1075;Belo Horizonte - MG;Mercado Livre;2;89,27;Concluído;178,54;2026-08
+PED-20250672;2026-08-28;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1061;São Paulo - SP;Mercado Livre;1;62,59;Concluído;62,59;2026-08
+PED-20250673;2026-08-30;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1156;Brasília - DF;Loja Física;1;396,48;Cancelado;396,48;2026-08
+PED-20250674;2026-08-30;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1095;Maceió - AL;Shopee;1;43,23;Cancelado;43,23;2026-08
+PED-20250675;2026-08-31;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1119;Natal - RN;Mercado Livre;1;58,29;Concluído;58,29;2026-08
+PED-20250676;2026-08-31;Suporte Articulado para Monitor;Acessórios;CLI-1241;Natal - RN;Loja Física;2;196,47;Concluído;392,94;2026-08
+PED-20250677;2026-09-01;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1116;Brasília - DF;Mercado Livre;1;443,57;Concluído;443,57;2026-09
+PED-20250678;2026-09-01;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1104;Vitória - ES;Loja Física;2;470,12;Concluído;940,24;2026-09
+PED-20250679;2026-09-02;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1235;Maceió - AL;Shopee;3;122,15;Concluído;366,45;2026-09
+PED-20250680;2026-09-02;Aspirador de Pó Vertical;Utilidades Domésticas;CLI-1293;Rio de Janeiro - RJ;Loja Física;2;217,57;Concluído;435,14;2026-09
+PED-20250681;2026-09-03;LEGO Classic Caixa Criativa;Brinquedos;CLI-1022;Rio de Janeiro - RJ;Shopee;3;198,93;Concluído;596,79;2026-09
+PED-20250682;2026-09-04;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1323;Goiânia - GO;Mercado Livre;5;120,09;Concluído;600,45;2026-09
+PED-20250683;2026-09-04;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1151;Porto Alegre - RS;Shopee;2;366,36;Concluído;732,72;2026-09
+PED-20250684;2026-09-05;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1257;Cuiabá - MT;Loja Física;1;172,53;Concluído;172,53;2026-09
+PED-20250685;2026-09-05;Mochila para Notebook 15.6;Acessórios;CLI-1231;Recife - PE;Loja Física;1;137,8;Concluído;137,8;2026-09
+PED-20250686;2026-09-05;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1333;Curitiba - PR;Shopee;4;341,16;Concluído;1364,64;2026-09
+PED-20250687;2026-09-05;Notebook Dell Inspiron 15;Informática;CLI-1325;Campo Grande - MS;Mercado Livre;1;3572,08;Concluído;3572,08;2026-09
+PED-20250688;2026-09-07;Boneca Barbie Profissões;Brinquedos;CLI-1195;Porto Alegre - RS;Mercado Livre;1;88,81;Concluído;88,81;2026-09
+PED-20250689;2026-09-09;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1027;Vitória - ES;Shopee;1;43,55;Concluído;43,55;2026-09
+PED-20250690;2026-09-12;Fone Bluetooth JBL Tune;Eletrônicos;CLI-1068;São Paulo - SP;Shopee;5;269,2;Concluído;1346,0;2026-09
+PED-20250691;2026-09-12;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1279;Recife - PE;Shopee;3;186,29;Concluído;558,87;2026-09
+PED-20250692;2026-09-16;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1227;Cuiabá - MT;Mercado Livre;1;119,35;Concluído;119,35;2026-09
+PED-20250693;2026-09-16;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1107;Rio de Janeiro - RJ;Shopee;1;131,57;Concluído;131,57;2026-09
+PED-20250694;2026-09-17;Mouse Sem Fio Logitech;Acessórios;CLI-1309;Campinas - SP;Mercado Livre;1;121,9;Cancelado;121,9;2026-09
+PED-20250695;2026-09-17;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1313;Cuiabá - MT;Shopee;2;45,77;Concluído;91,54;2026-09
+PED-20250696;2026-09-18;Mochila para Notebook 15.6;Acessórios;CLI-1185;Belém - PA;Mercado Livre;4;142,47;Concluído;569,88;2026-09
+PED-20250697;2026-09-18;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1282;Brasília - DF;Mercado Livre;1;358,94;Concluído;358,94;2026-09
+PED-20250698;2026-09-20;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1108;Campo Grande - MS;Mercado Livre;2;128,78;Concluído;257,56;2026-09
+PED-20250699;2026-09-20;Teclado Mecânico Redragon;Informática;CLI-1310;Maceió - AL;Mercado Livre;4;255,5;Cancelado;1022,0;2026-09
+PED-20250700;2026-09-25;Smartwatch Amazfit Bip;Eletrônicos;CLI-1320;Campo Grande - MS;Shopee;1;500,27;Concluído;500,27;2026-09
+PED-20250701;2026-09-26;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1313;Curitiba - PR;Mercado Livre;1;185,44;Concluído;185,44;2026-09
+PED-20250702;2026-09-26;Teclado Mecânico Redragon;Informática;CLI-1061;Campinas - SP;Shopee;2;253,04;Concluído;506,08;2026-09
+PED-20250703;2026-09-26;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1287;Goiânia - GO;Shopee;3;344,08;Concluído;1032,24;2026-09
+PED-20250704;2026-09-28;"Smart TV Samsung 50"" 4K";Eletrônicos;CLI-1260;Manaus - AM;Mercado Livre;1;2352,88;Concluído;2352,88;2026-09
+PED-20250705;2026-09-30;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1316;Manaus - AM;Mercado Livre;5;387,5;Concluído;1937,5;2026-09
+PED-20250706;2026-09-30;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1331;Cuiabá - MT;Shopee;1;185,25;Concluído;185,25;2026-09
+PED-20250707;2026-09-30;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1212;João Pessoa - PB;Shopee;4;389,76;Concluído;1559,04;2026-09
+PED-20250708;2026-10-01;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1107;Belém - PA;Loja Física;2;130,37;Concluído;260,74;2026-10
+PED-20250709;2026-10-02;Monitor LG UltraWide 29;Informática;CLI-1016;Salvador - BA;Shopee;1;1270,48;Concluído;1270,48;2026-10
+PED-20250710;2026-10-02;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1305;Manaus - AM;Mercado Livre;1;59,24;Concluído;59,24;2026-10
+PED-20250711;2026-10-02;SSD Kingston NV2 1TB;Informática;CLI-1255;Goiânia - GO;Loja Física;3;416,38;Concluído;1249,14;2026-10
+PED-20250712;2026-10-03;Suporte Articulado para Monitor;Acessórios;CLI-1058;Belo Horizonte - MG;Mercado Livre;1;186,15;Concluído;186,15;2026-10
+PED-20250713;2026-10-03;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1248;Natal - RN;Mercado Livre;4;276,13;Concluído;1104,52;2026-10
+PED-20250714;2026-10-04;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1074;Campo Grande - MS;Loja Física;2;154,03;Concluído;308,06;2026-10
+PED-20250715;2026-10-05;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1236;Goiânia - GO;Mercado Livre;1;46,01;Concluído;46,01;2026-10
+PED-20250716;2026-10-07;Impressora Multifuncional HP;Informática;CLI-1171;Goiânia - GO;Shopee;1;714,62;Concluído;714,62;2026-10
+PED-20250717;2026-10-08;Impressora Multifuncional HP;Informática;CLI-1328;Brasília - DF;Mercado Livre;3;706,81;Concluído;2120,43;2026-10
+PED-20250718;2026-10-09;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1344;São Paulo - SP;Mercado Livre;1;153,99;Concluído;153,99;2026-10
+PED-20250719;2026-10-10;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1106;Goiânia - GO;Mercado Livre;1;59,98;Concluído;59,98;2026-10
+PED-20250720;2026-10-10;Boneca Barbie Profissões;Brinquedos;CLI-1160;Porto Alegre - RS;Mercado Livre;2;86,94;Concluído;173,88;2026-10
+PED-20250721;2026-10-10;Teclado Mecânico Redragon;Informática;CLI-1026;Salvador - BA;Mercado Livre;1;259,98;Concluído;259,98;2026-10
+PED-20250722;2026-10-11;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1229;Cuiabá - MT;Loja Física;2;60,68;Concluído;121,36;2026-10
+PED-20250723;2026-10-14;Teclado Mecânico Redragon;Informática;CLI-1048;Vitória - ES;Shopee;3;251,59;Cancelado;754,77;2026-10
+PED-20250724;2026-10-15;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1115;Belém - PA;Mercado Livre;1;377,88;Cancelado;377,88;2026-10
+PED-20250725;2026-10-15;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1341;Natal - RN;Mercado Livre;1;468,16;Concluído;468,16;2026-10
+PED-20250726;2026-10-16;Notebook Dell Inspiron 15;Informática;CLI-1180;Belém - PA;Mercado Livre;1;3491,27;Concluído;3491,27;2026-10
+PED-20250727;2026-10-17;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1053;Cuiabá - MT;Mercado Livre;1;57,67;Concluído;57,67;2026-10
+PED-20250728;2026-10-18;SSD Kingston NV2 1TB;Informática;CLI-1206;Salvador - BA;Mercado Livre;2;421,38;Concluído;842,76;2026-10
+PED-20250729;2026-10-18;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1107;Campinas - SP;Shopee;3;172,09;Concluído;516,27;2026-10
+PED-20250730;2026-10-18;Carrinho Controle Remoto Off-Road;Brinquedos;CLI-1121;João Pessoa - PB;Shopee;1;150,57;Concluído;150,57;2026-10
+PED-20250731;2026-10-19;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1238;Goiânia - GO;Mercado Livre;1;353,12;Concluído;353,12;2026-10
+PED-20250732;2026-10-19;Air Fryer Mondial 4L;Utilidades Domésticas;CLI-1306;Rio de Janeiro - RJ;Shopee;2;353,34;Concluído;706,68;2026-10
+PED-20250733;2026-10-20;Monitor LG UltraWide 29;Informática;CLI-1298;Porto Alegre - RS;Mercado Livre;4;1340,18;Concluído;5360,72;2026-10
+PED-20250734;2026-10-21;Mochila para Notebook 15.6;Acessórios;CLI-1200;Manaus - AM;Mercado Livre;2;139,43;Concluído;278,86;2026-10
+PED-20250735;2026-10-21;Carregador Portátil PowerBank 10000mAh;Eletrônicos;CLI-1348;Belém - PA;Mercado Livre;1;133,72;Cancelado;133,72;2026-10
+PED-20250736;2026-10-21;Impressora Multifuncional HP;Informática;CLI-1262;Belém - PA;Mercado Livre;1;655,11;Concluído;655,11;2026-10
+PED-20250737;2026-10-21;LEGO Classic Caixa Criativa;Brinquedos;CLI-1287;São Paulo - SP;Loja Física;3;189,92;Concluído;569,76;2026-10
+PED-20250738;2026-10-21;Mochila para Notebook 15.6;Acessórios;CLI-1202;Campinas - SP;Mercado Livre;2;141,81;Concluído;283,62;2026-10
+PED-20250739;2026-10-22;Boneca Barbie Profissões;Brinquedos;CLI-1244;Belém - PA;Loja Física;1;91,36;Concluído;91,36;2026-10
+PED-20250740;2026-10-22;Cafeteira Elétrica Dolce Gusto;Utilidades Domésticas;CLI-1344;Porto Alegre - RS;Shopee;1;449,29;Concluído;449,29;2026-10
+PED-20250741;2026-10-24;Liquidificador Philips Walita;Utilidades Domésticas;CLI-1070;Vitória - ES;Mercado Livre;1;188,44;Concluído;188,44;2026-10
+PED-20250742;2026-10-25;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1233;Belém - PA;Shopee;1;121,38;Concluído;121,38;2026-10
+PED-20250743;2026-10-25;Cabo HDMI 2.1 2 metros;Acessórios;CLI-1004;Campo Grande - MS;Mercado Livre;2;44,66;Concluído;89,32;2026-10
+PED-20250744;2026-10-25;Caixa de Som Alexa Echo Dot;Eletrônicos;CLI-1296;Belém - PA;Shopee;1;395,17;Cancelado;395,17;2026-10
+PED-20250745;2026-10-26;Impressora Multifuncional HP;Informática;CLI-1041;Brasília - DF;Loja Física;1;687,73;Concluído;687,73;2026-10
+PED-20250746;2026-10-26;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1313;Belo Horizonte - MG;Shopee;1;277,67;Concluído;277,67;2026-10
+PED-20250747;2026-10-26;Kit Massinha de Modelar Play-Doh;Brinquedos;CLI-1028;Vitória - ES;Mercado Livre;4;58,78;Concluído;235,12;2026-10
+PED-20250748;2026-10-26;Jogo de Tabuleiro Banco Imobiliário;Brinquedos;CLI-1170;Goiânia - GO;Shopee;1;120,79;Cancelado;120,79;2026-10
+PED-20250749;2026-10-27;Mouse Sem Fio Logitech;Acessórios;CLI-1306;Rio de Janeiro - RJ;Shopee;2;122,24;Concluído;244,48;2026-10
+PED-20250750;2026-10-30;Jogo de Panelas Antiaderente 5 Peças;Utilidades Domésticas;CLI-1027;São Paulo - SP;Shopee;2;280,31;Concluído;560,62;2026-10
